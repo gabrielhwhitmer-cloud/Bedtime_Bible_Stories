@@ -12,6 +12,7 @@ const today=()=>iso(new Date());
 // Same storage keys as the original site, so saved progress carries over.
 const KEY='bedtime-with-god-2026-2027-read-v1',TEXTKEY='bedtime-with-god-text-size-v1';
 const SIZES=['1','1.18','1.4'];
+let comicPanels=[],comicIndex=0,comicFull=false;
 let lessons=[],lookup=new Map(),completed=new Set(),storageOK=true,sel=0,step=0,shownMonth=MONTHS[0];
 
 function loadSaved(){
@@ -80,8 +81,67 @@ function renderArt(l){
   img.src=l.image;
  }else sky();
 }
+// Comic metadata references positions in full Scripture, not duplicated text.
+function prepareComic(l){
+ const meta=l.comic, all=l.passages.flatMap(([ref, verses])=>verses.map(v=>({ref,verse:v})));
+ if(!meta||!Array.isArray(meta.panels)||!meta.panels.length)return [];
+ const used=[];
+ const out=meta.panels.map(panel=>{
+  const {start,end,image,alt,speech}=panel;
+  if(!Number.isInteger(start)||!Number.isInteger(end)||start<0||end<start||end>=all.length||
+    typeof image!=='string'||!/^images\/[\w.-]+\.(webp|png|jpe?g)$/i.test(image))return null;
+  const items=all.slice(start,end+1);for(let i=start;i<=end;i++)used.push(i);
+  return {items,image,alt:alt||'',speech:speech===true};
+ });
+ return out.every(Boolean)&&used.length===all.length&&used.every((v,i)=>v===i)?out:[];
+}
+function renderComic(){
+ const box=$('comic-reader'),short=$('short'),has=comicPanels.length>0;
+ box.hidden=!has;short.hidden=has;
+ if(!has)return;
+ $('comic-ref').textContent=lessons[sel].scripture;
+ const grid=$('comic-grid');grid.replaceChildren();grid.classList.toggle('is-full',comicFull);
+ $('comic-single').setAttribute('aria-pressed',String(!comicFull));
+ $('comic-full').setAttribute('aria-pressed',String(comicFull));
+ const chosen=comicFull?comicPanels:[comicPanels[comicIndex]];
+ for(const panel of chosen){
+  const card=document.createElement('article'); card.className='comic-panel';
+  const art=document.createElement('div');art.className='comic-art';
+  const img=document.createElement('img');img.src=panel.image;img.alt=panel.alt;img.decoding='async';
+  img.addEventListener('error',()=>{art.hidden=true},{once:true});
+  art.append(img);card.append(art);
+  const caption=document.createElement('div');caption.className='comic-caption'+(panel.speech?' is-speech':'');
+  for(const {verse:[n,w]} of panel.items){
+   const p=document.createElement('p');p.className='comic-verse';
+   const sup=document.createElement('sup');sup.textContent=n;p.append(sup,document.createTextNode(w||''));
+   caption.append(p);
+  }
+  card.append(caption);grid.append(card);
+ }
+ $('comic-controls').hidden=comicFull;
+ $('comic-count').textContent='Panel '+(comicIndex+1)+' of '+comicPanels.length;
+ const pages=$('comic-pages');pages.replaceChildren();
+ for(let i=0;i<comicPanels.length;i++){
+  const b=document.createElement('button');b.type='button';b.textContent=i+1;
+  b.setAttribute('aria-label','Panel '+(i+1)+' of '+comicPanels.length);
+  if(i===comicIndex)b.setAttribute('aria-current','true');
+  b.addEventListener('click',()=>{comicIndex=i;renderComic();renderStep(false);$('comic-pages').children[i]?.focus()});
+  pages.append(b);
+ }
+}
+function comicNavigate(dir){
+ if(step!==2||!comicPanels.length||comicFull)return false;
+ const next=comicIndex+dir;
+ if(next<0||next>=comicPanels.length)return false;
+ comicIndex=next;renderComic();renderStep(false);window.scrollTo(0,0);return true;
+}
+function navigate(dir){if(!comicNavigate(dir))goStep(step+dir)}
+function setComicView(full){
+ comicFull=full;renderComic();renderStep(false);
+}
 function renderLesson(){
  const l=lessons[sel];
+ comicPanels=prepareComic(l);comicIndex=0;comicFull=false;
  $('monthly').textContent='Month · '+l.monthlyTheme;
  $('week').textContent='This week: '+l.theme;
  $('title').textContent=l.title;
@@ -95,6 +155,7 @@ function renderLesson(){
  renderArt(l);
  renderPassages('short',l.shortPassages);
  renderPassages('passages',l.passages);
+ renderComic();
  renderWords(l);
  $('full').open=false;
  renderDone();
@@ -110,7 +171,8 @@ function renderStep(focus){
  document.querySelectorAll('#dots li').forEach((li,i)=>{li.className=i===step?'now':i<step?'done':''});
  $('back').disabled=step===0&&sel===0;
  $('back').textContent=step===0?'‹ Last night':'‹ Back';
- $('forward').textContent=FORWARD[step];
+ $('forward').textContent=(step===2&&comicPanels.length&&!comicFull&&comicIndex<comicPanels.length-1)?'Next panel ›':FORWARD[step];
+ if(step===2&&comicPanels.length&&!comicFull&&comicIndex>0)$('back').textContent='‹ Panel';
  $('bottom').hidden=false;
  if(focus){window.scrollTo(0,0);const h=document.querySelector('.step:not([hidden]) h1,.step:not([hidden]) h2');h&&h.focus({preventScroll:true})}
 }
@@ -153,8 +215,10 @@ function renderCalendar(){
  $('go-unread').disabled=completed.size===lessons.length;
 }
 function wire(){
- $('back').addEventListener('click',()=>goStep(step-1));
- $('forward').addEventListener('click',()=>goStep(step+1));
+ $('back').addEventListener('click',()=>navigate(-1));
+ $('forward').addEventListener('click',()=>navigate(1));
+ $('comic-single').addEventListener('click',()=>setComicView(false));
+ $('comic-full').addEventListener('click',()=>setComicView(true));
  $('complete').addEventListener('click',()=>{
   const d=lessons[sel].date;completed.has(d)?completed.delete(d):completed.add(d);save();renderDone();renderCalendar();
   $('status').textContent=completed.has(d)?'Marked as read.':'Marked as unread.';
@@ -171,13 +235,13 @@ function wire(){
  document.querySelectorAll('.sz').forEach(b=>b.addEventListener('click',()=>{applySize(b.dataset.size);try{localStorage.setItem(TEXTKEY,b.dataset.size)}catch{}}));
  document.addEventListener('keydown',e=>{
   if(menu.open||e.target.closest('select,input,textarea,details>summary')||e.altKey||e.ctrlKey||e.metaKey)return;
-  if(e.key==='ArrowRight')goStep(step+1);else if(e.key==='ArrowLeft')goStep(step-1);
+  if(e.key==='ArrowRight')navigate(1);else if(e.key==='ArrowLeft')navigate(-1);
  });
  let x0=null,y0=0;
  document.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
  document.addEventListener('touchend',e=>{
   if(x0===null||menu.open)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;
-  if(Math.abs(dx)>70&&Math.abs(dy)<45){if(e.target.closest('.full[open]'))return;dx<0?goStep(step+1):goStep(step-1)}
+  if(Math.abs(dx)>70&&Math.abs(dy)<45){if(e.target.closest('.full[open]'))return;dx<0?navigate(1):navigate(-1)}
  },{passive:true});
 }
 async function init(){
