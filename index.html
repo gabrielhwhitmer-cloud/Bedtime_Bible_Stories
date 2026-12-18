@@ -46,6 +46,7 @@ h2{font:700 clamp(31px,4.3vw,43px)/1.13 var(--serif);letter-spacing:-.6px;margin
 .bible-credit{font-size:11px;color:var(--muted);margin:16px 0 0;border-top:1px solid var(--line);padding-top:9px}
 .bible-credit a{color:inherit}.variant-note{font:italic 14px/1.5 system-ui,sans-serif;color:var(--muted)}.lesson-explanation>.section-label{margin-bottom:9px}
 .story{font:clamp(20px,2.35vw,23px)/1.64 var(--serif);margin:0 0 25px;white-space:pre-wrap}
+.lesson-art{margin:0 0 22px;text-align:center}.lesson-art img{display:block;margin:auto;max-width:100%;max-height:260px;width:auto;height:auto;border-radius:15px;border:1px solid var(--line)}.bible+.takeaway{margin:0 0 14px}
 .reflection,.prayer{padding:17px 19px;border-radius:15px;margin-top:14px}
 .reflection{background:#efc7820e;border:1px solid #efc78236}
 .prayer{background:#101c2d;border:1px solid #33465c}
@@ -163,14 +164,16 @@ footer{color:var(--muted);text-align:center;font-size:12px;margin-top:24px}
 </aside>
 <article class="reader" id="reader" aria-label="Daily Bible lesson">
 <div class="nav"><button type="button" id="prev" aria-label="Previous night">‹</button><div class="date-block"><strong id="date"></strong><span id="night-label"></span></div><button type="button" id="next" aria-label="Next night">›</button></div>
-<div class="reading-tools"><label class="text-size" for="text-size">Reading text <select id="text-size"><option value="1">Normal</option><option value="1.18">Large</option><option value="1.4">Extra large</option></select></label><p class="reading-steps">Read · Talk · Pray</p></div>
+<div class="reading-tools"><label class="text-size" for="text-size">Reading text <select id="text-size"><option value="1">Normal</option><option value="1.18">Large</option><option value="1.4">Extra large</option></select></label><p class="reading-steps">Story · Read · Talk · Pray</p></div>
 <div class="read-content">
 <p class="monthly-theme" id="monthlyTheme"></p><p class="theme" id="theme"></p>
 <h2 id="title" tabindex="-1"></h2>
 <p class="scripture"><strong>Scripture:</strong> <span id="scripture"></span></p>
+<figure class="lesson-art" id="lesson-art" hidden><img id="lesson-img" alt="" decoding="async"></figure>
+<section class="lesson-explanation" aria-label="Child-friendly explanation"><span class="section-label">Tell the story · in our own words</span><p class="story" id="story"></p></section>
 <section class="bible short-reading" aria-label="Bedtime Scripture"><span class="section-label">Read together · World English Bible</span><div id="shortPassages"></div><div id="word-help" class="word-help" hidden></div><p class="reading-note">These are selected Bible verses. The full reading is below if you want more.</p></section>
+<div class="takeaway"><span class="section-label">Remember tonight</span><p id="takeaway"></p></div>
 
-<section class="lesson-explanation" aria-label="Child-friendly explanation"><span class="section-label">Tell the story · in our own words</span><p class="story" id="story"></p><div class="takeaway"><span class="section-label">Remember tonight</span><p id="takeaway"></p></div></section>
 <section class="reflection"><span class="section-label">Talk together</span><p id="question"></p></section>
 <section class="prayer"><span class="section-label">Let's pray</span><p id="prayer"></p></section>
 <details class="bible" id="bible">
@@ -183,7 +186,7 @@ footer{color:var(--muted);text-align:center;font-size:12px;margin-top:24px}
 </article>
 
 </main>
-<details class="help"><summary>How to use these lessons</summary><p>Read the selected Bible verses aloud, explain unfamiliar words, tell the story, remember the main idea, talk together, and pray. Aim for about five minutes; a shorter bedtime reading is fine if your child is tired. Choose a larger reading text size if helpful.</p><p>The optional full Scripture reading gives grown-ups more context. Some passages describe difficult events; use your judgment about what to read aloud. The story, word explanations, and prayer are written in our own words, not quoted Scripture. Read progress is saved on this browser, not synchronized across devices.</p><p>December 2026 introduces Advent. January through December 2027 includes all 66 books of the Protestant Bible in themed weekly lessons and monthly themes. This is a selected-passage journey through the whole Bible, not a verse-by-verse reading of every chapter. Theme weeks can cross calendar months.</p><p>Scripture is the World English Bible (WEB), public domain. The short reading uses exact verses, sometimes with intervening verses omitted; full passages are always available.</p></details>
+<details class="help"><summary>How to use these lessons</summary><p>Tell the story, read the selected Bible verses aloud, explain unfamiliar words, remember the main idea, talk together, and pray. Aim for about five minutes; a shorter bedtime reading is fine if your child is tired. Choose a larger reading text size if helpful.</p><p>The optional full Scripture reading gives grown-ups more context. Some passages describe difficult events; use your judgment about what to read aloud. The story, word explanations, and prayer are written in our own words, not quoted Scripture. Read progress is saved on this browser, not synchronized across devices.</p><p>December 2026 introduces Advent. January through December 2027 includes all 66 books of the Protestant Bible in themed weekly lessons and monthly themes. This is a selected-passage journey through the whole Bible, not a verse-by-verse reading of every chapter. Theme weeks can cross calendar months.</p><p>Scripture is the World English Bible (WEB), public domain. The short reading uses exact verses, sometimes with intervening verses omitted; full passages are always available.</p></details>
 <div class="sr-only" id="lesson-status" role="status" aria-live="polite" aria-atomic="true"></div>
 <footer>“as for me and my house, we will serve Yahweh.” — Joshua 24:15 (WEB, excerpt)</footer>
 </div>
@@ -265,6 +268,12 @@ function renderPassages(target, passages){
   $(target).append(section);
  }
 }
+function renderArt(l){
+ const fig=$('lesson-art'),img=$('lesson-img');
+ img.onerror=()=>{fig.hidden=true};
+ if(typeof l.image==='string'&&/^images\/[\w.-]+\.(webp|png|jpe?g|svg)$/i.test(l.image)){img.alt=l.imageAlt||'';img.src=l.image;fig.hidden=false}
+ else{fig.hidden=true;img.removeAttribute('src');img.alt=''}
+}
 function renderStory(){
  const l=lessons[selected];
  $('date').textContent=fmt.format(localDate(l.date));
@@ -273,6 +282,7 @@ function renderStory(){
  for(const k of ['title','scripture','story','question','prayer','takeaway']) $(k).textContent=l[k];
  $('monthlyTheme').textContent='Month · '+l.monthlyTheme;
  $('theme').textContent='Week · '+l.theme;
+ renderArt(l);
  renderPassages('shortPassages',l.shortPassages);
  renderWordHelp(l);
  renderPassages('passages',l.passages);

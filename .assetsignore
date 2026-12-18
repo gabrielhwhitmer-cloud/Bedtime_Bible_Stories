@@ -1,3 +1,6 @@
-# Only publish the website, not repository or build metadata.
+# Only publish the website and its pictures, not repository or build metadata.
 /*
 !/index.html
+!/images
+!/images/*
+/images/README.txt
