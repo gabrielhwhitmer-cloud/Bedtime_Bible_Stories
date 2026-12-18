@@ -1336,7 +1336,7 @@
     "theme": "Advent: Joy and love",
     "title": "Love is God's greatest gift",
     "scripture": "John 3:16–17",
-    "story": "Christmas gifts can be fun, but God's greatest gift is much more wonderful than any toy. God loved the world so much that He gave His Son, Jesus. Jesus is God's gift. Jesus came to save us, not to condemn the world. Think of someone helping a child safely out of the water: God sent Jesus to save us, like a rescue. When we think about Christmas, we can remember how greatly God loves us.\n\nGod's gift was not something we could earn by being good. Jesus came so that people who believe in Him may have eternal life with God.",
+    "story": "Christmas gifts can be fun, but God's greatest gift is much more wonderful than any toy. God loved the world so much that He gave His Son, Jesus. Jesus is God's gift. Jesus came to save us, not to condemn the world. When we think about Christmas, we can remember how greatly God loves us.\n\nGod's gift was not something we could earn by being good. Jesus came so that people who believe in Him may have eternal life with God.",
     "question": "How can you show someone that they are loved?",
     "prayer": "Dear God, thank You for loving us and giving us Jesus. Amen.",
     "passages": [
@@ -1387,12 +1387,12 @@
         {
           "start": 1,
           "end": 1,
-          "image": "images/safe-rescue.webp",
-          "alt": "A child is helped safely onto the riverbank, where a family waits, symbolizing salvation.",
+          "image": "images/nativity-quiet.webp",
+          "alt": "Mary and Joseph watch over the newborn Jesus in a manger under a starry night sky, showing God sending his Son into the world.",
           "speech": false,
           "narration": [],
-          "ratio": 0.914373,
-          "sky": "#71b7fc"
+          "ratio": 1.502504,
+          "sky": "#163e9b"
         }
       ]
     },
