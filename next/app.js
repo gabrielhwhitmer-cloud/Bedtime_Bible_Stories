@@ -1,4 +1,5 @@
 'use strict';
+window.addEventListener('error',e=>{const m=document.getElementById('load-msg');if(m){m.hidden=false;m.textContent='Something went wrong: '+e.message}});
 (()=>{
 const $=id=>document.getElementById(id);
 const MONTHS=['2026-12','2027-01','2027-02','2027-03','2027-04','2027-05','2027-06','2027-07','2027-08','2027-09','2027-10','2027-11','2027-12'];
@@ -159,7 +160,7 @@ function wire(){
   $('status').textContent=completed.has(d)?'Marked as read.':'Marked as unread.';
  });
  const menu=$('menu');
- $('open-menu').addEventListener('click',()=>{shownMonth=lessons[sel].date.slice(0,7);renderCalendar();menu.showModal()});
+ $('open-menu').addEventListener('click',()=>{shownMonth=lessons[sel].date.slice(0,7);renderCalendar();(menu.showModal?menu.showModal():menu.setAttribute('open',''))});
  $('close-menu').addEventListener('click',()=>menu.close());
  menu.addEventListener('click',e=>{if(e.target===menu)menu.close()});
  $('go-today').addEventListener('click',()=>{menu.close();open(nowIndex())});
