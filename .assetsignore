@@ -1,10 +1,10 @@
-# Only publish the website and its pictures, not repository or build metadata.
+# Only publish the website, its data and its pictures, not repository or build files.
 /*
 !/index.html
+!/style.css
+!/app.js
+!/data
+!/data/*
 !/images
 !/images/*
 /images/README.txt
-!/next
-!/next/*
-!/next/data
-!/next/data/*

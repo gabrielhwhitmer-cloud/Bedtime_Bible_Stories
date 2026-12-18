@@ -77,7 +77,7 @@ function renderArt(l){
  img.onerror=sky;
  if(typeof l.image==='string'&&/^images\/[\w.-]+\.(webp|png|jpe?g|svg)$/i.test(l.image)){
   art.classList.remove('sky');img.alt=l.imageAlt||'';img.hidden=false;
-  img.src='../'+l.image;
+  img.src=l.image;
  }else sky();
 }
 function renderLesson(){
