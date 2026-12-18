@@ -1,0 +1,3 @@
+# Only publish the website, not repository or build metadata.
+/*
+!/index.html
