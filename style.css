@@ -126,3 +126,12 @@ dialog::backdrop{background:rgba(8,10,28,.75)}
 .comic-grid.is-full.is-long .comic-panel .comic-verse{font-size:calc(22px*var(--scale))}
 .comic-grid.is-full.is-long .comic-panel .comic-overlay{max-width:92%;align-self:center}
 }
+
+/* Phones: show each caption above its picture instead of on top of it, so the art is never covered. */
+@media(max-width:619px){
+ .comic-panel,.comic-grid.is-full .comic-panel{aspect-ratio:auto;min-height:0;padding:7px 7px 0}
+ .comic-overlay{order:1}
+ .comic-art{order:2;position:static;inset:auto;z-index:auto;width:calc(100% + 14px);margin:2px -7px 0;aspect-ratio:var(--art-ratio,4/3);flex:none}
+ .comic-caption.is-speech{margin-bottom:12px}
+ .comic-grid.is-full.is-long .comic-panel .comic-overlay{max-width:100%}
+}
