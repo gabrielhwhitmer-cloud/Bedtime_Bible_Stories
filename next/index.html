@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1b2145">
+<title>Bedtime with God</title>
+<meta name="description" content="A five-minute Bible story, verses, question and prayer for each night, December 2026 through December 2027.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<header class="top">
+ <p class="brand">Bedtime with God</p>
+ <button type="button" class="menu-btn" id="open-menu" aria-haspopup="dialog">Calendar</button>
+</header>
+<ol class="dots" id="dots" aria-label="Tonight's steps"></ol>
+<main id="lesson" aria-live="off">
+ <p class="load-msg" id="load-msg">Getting tonight's story ready…</p>
+
+ <section class="step" data-step="0" hidden aria-labelledby="title">
+  <div class="art" id="art"><img id="art-img" alt="" decoding="async" hidden></div>
+  <p class="eyebrow" id="monthly"></p>
+  <p class="eyebrow week" id="week"></p>
+  <h1 id="title" tabindex="-1"></h1>
+  <p class="when"><span id="date"></span> <span class="tonight" id="tonight" hidden>· Tonight</span></p>
+  <p class="ref">Bible: <span id="scripture"></span></p>
+  <p class="hello">About five minutes: a story, a few Bible verses, a question, and a prayer.</p>
+ </section>
+
+ <section class="step" data-step="1" hidden aria-labelledby="h-story">
+  <h2 id="h-story" tabindex="-1">Let’s hear the story</h2>
+  <p class="story" id="story"></p>
+ </section>
+
+ <section class="step" data-step="2" hidden aria-labelledby="h-verses">
+  <h2 id="h-verses" tabindex="-1">Now the Bible words</h2>
+  <p class="eyebrow">World English Bible</p>
+  <div id="short"></div>
+  <div class="words" id="words" hidden></div>
+  <details class="full" id="full">
+   <summary>Full Bible reading · for grown-ups</summary>
+   <div id="passages"></div>
+   <p class="credit">Scripture: <a href="https://ebible.org/web/">World English Bible</a>, 2020 stable text edition (public domain). Verse wording copied from the <a href="https://ebible.org/Scriptures/eng-web_vpl.zip">official eBible.org verse text</a>; paragraph formatting and translator notes are not included.</p>
+  </details>
+ </section>
+
+ <section class="step" data-step="3" hidden aria-labelledby="h-talk">
+  <h2 id="h-talk" tabindex="-1">Let’s talk</h2>
+  <div class="card remember"><p class="eyebrow">Remember tonight</p><p id="takeaway"></p></div>
+  <div class="card"><p class="eyebrow">Our question</p><p class="big" id="question"></p></div>
+ </section>
+
+ <section class="step" data-step="4" hidden aria-labelledby="h-pray">
+  <h2 id="h-pray" tabindex="-1">Let’s pray</h2>
+  <p class="prayer" id="prayer"></p>
+ </section>
+
+ <section class="step" data-step="5" hidden aria-labelledby="h-done">
+  <h2 id="h-done" tabindex="-1">Good night!</h2>
+  <p class="big center">We finished tonight’s story.</p>
+  <button type="button" class="star-btn" id="complete" aria-pressed="false"><span class="star" aria-hidden="true">★</span><span id="complete-label">We read it!</span></button>
+  <p class="small center" id="total"></p>
+  <p class="small center warn" id="storage-warning" hidden>Reading progress can’t be saved in this browser. It will reset when you close this page.</p>
+ </section>
+</main>
+
+<nav class="bottom" id="bottom" aria-label="Move between steps" hidden>
+ <button type="button" class="btn ghost" id="back">‹ Back</button>
+ <button type="button" class="btn primary" id="forward">Start</button>
+</nav>
+</div>
+
+<dialog id="menu" aria-labelledby="menu-title">
+ <div class="sheet">
+  <div class="sheet-head"><h2 id="menu-title">Reading calendar</h2><button type="button" class="btn ghost small-btn" id="close-menu">Close</button></div>
+  <div class="quick">
+   <button type="button" class="btn ghost small-btn" id="go-today">Go to tonight</button>
+   <button type="button" class="btn ghost small-btn" id="go-unread">Next unread</button>
+  </div>
+  <div class="month-nav"><button type="button" id="month-prev" aria-label="Previous month">‹</button><select id="month" aria-label="Choose month"></select><button type="button" id="month-next" aria-label="Next month">›</button></div>
+  <div class="month-info"><strong id="cal-theme"></strong><p id="cal-connection"></p></div>
+  <div class="weekdays" aria-hidden="true"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+  <div class="days" id="days"></div>
+  <div class="progress"><div class="progress-row"><span id="m-label"></span><strong id="m-count"></strong></div><div class="track" id="track" role="progressbar" aria-label="Month reading progress" aria-valuemin="0" aria-valuemax="100"><div class="fill" id="fill"></div></div></div>
+  <div class="size"><span id="size-label">Reading text size</span>
+   <div role="group" aria-labelledby="size-label" class="size-btns">
+    <button type="button" data-size="1" class="sz s1" aria-label="Normal">A</button>
+    <button type="button" data-size="1.18" class="sz s2" aria-label="Large">A</button>
+    <button type="button" data-size="1.4" class="sz s3" aria-label="Extra large">A</button>
+   </div></div>
+  <details class="help"><summary>How to use these lessons</summary>
+   <p>Tell the story, read the selected Bible verses aloud, remember the main idea, talk together, and pray. Aim for about five minutes; a shorter bedtime is fine if your child is tired.</p>
+   <p>The full Bible reading, in the verses step, gives grown-ups more context. Some passages describe hard events; use your judgment about what to read aloud. The story, word explanations, and prayer are written in our own words, not quoted Scripture. Progress is saved on this browser only.</p>
+   <p>December 2026 introduces Advent. January through December 2027 covers all 66 books of the Protestant Bible in themed weekly lessons. This is a selected-passage journey, not a verse-by-verse reading. The short reading uses exact World English Bible verses, sometimes skipping verses in between.</p>
+  </details>
+ </div>
+</dialog>
+
+<div class="sr-only" id="status" role="status" aria-live="polite" aria-atomic="true"></div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -4,3 +4,7 @@
 !/images
 !/images/*
 /images/README.txt
+!/next
+!/next/*
+!/next/data
+!/next/data/*
