@@ -84,3 +84,45 @@ dialog::backdrop{background:rgba(8,10,28,.75)}
 .help summary{cursor:pointer;font-weight:700;padding:10px 0;min-height:44px}.help p{font-size:15px;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media print{body{background:#fff;color:#111}.top,.dots,.bottom,#complete,#total,dialog,.star-btn{display:none!important}.app{padding:0}.step[hidden]{display:block!important}.step[data-step="0"] .art,.step[data-step="5"]{display:none}.step,.passage{break-inside:avoid}.card,.passage{background:none;border-color:#999}.eyebrow,.passage h3{color:#555}.story,.prayer,.verse,.big,#takeaway{font-size:14pt;color:#111}.verse sup{color:#555}.full{display:block}.full:not([open]) *{display:none}.full[open] summary{display:none}.muted,.hello,.when{color:#444}.words{border-color:#999}}
+
+/* Illustrated Scripture — exact verse text remains HTML, never part of the art. */
+[hidden]{display:none!important}
+.comic-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+.comic-ref{color:var(--gold);font-weight:800;font-size:16px}
+.comic-toggle{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:rgba(0,0,0,.16)}
+.comic-toggle button{font-size:14px;border:0;background:transparent;color:var(--muted);border-radius:999px;padding:9px 13px;min-height:40px;cursor:pointer;font-weight:800}
+.comic-toggle button[aria-pressed=true]{background:var(--gold);color:var(--gold-ink)}
+.comic-edit-bar{display:flex;gap:8px;margin:0 0 10px;flex-wrap:wrap}
+.comic-edit-bar button{min-height:40px;border:1px solid var(--line);border-radius:10px;padding:6px 14px;background:var(--card);font-size:14px;font-weight:700;cursor:pointer}
+.comic-edit-bar button[aria-pressed=true]{background:var(--gold);color:var(--gold-ink)}
+.comic-edit-note{padding:9px 12px;background:#43364d;border:1px solid #f8c981;border-radius:8px;font-size:14px;margin:0 0 10px;color:#ffeac5}
+.comic-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;touch-action:pan-y;padding:6px;background:#fff4d9;border-radius:5px}
+.comic-panel{position:relative;isolation:isolate;min-width:0;min-height:min-content;aspect-ratio:var(--art-ratio,4/3);overflow:hidden;border:2px solid #2a241f;border-radius:5px;background:var(--art-sky,#82c3f3);color:#231e18;padding:7px 7px var(--art-reserve,53%);display:flex;flex-direction:column}
+.comic-art{position:absolute;inset:auto 0 0;width:100%;aspect-ratio:var(--art-ratio,4/3);z-index:-1;overflow:hidden;background:#d3bb91}
+.comic-art img{width:100%;height:100%;display:block;object-fit:cover}
+.comic-overlay{display:flex;flex-direction:column;gap:5px;align-items:stretch;position:relative;z-index:1}
+.comic-caption{margin:0;padding:10px 12px;background:#fff6dd;border:2px solid #30271c;border-radius:5px;overflow-wrap:anywhere;box-shadow:1px 2px 0 #29201730}
+.comic-caption.is-speech{position:relative;background:#fffefa;border-radius:20px;margin-bottom:8px}
+.comic-caption.is-speech::after{content:"";position:absolute;bottom:-11px;left:28px;width:16px;height:16px;background:#fffefa;border-right:2px solid #30271c;border-bottom:2px solid #30271c;transform:skewX(10deg) rotate(45deg)}
+.comic-verse{font:700 calc(clamp(17px,4.1vw,23px)*var(--scale))/1.29 var(--serif);margin:0 0 5px;white-space:pre-wrap}
+.comic-verse:last-child{margin-bottom:0}
+.comic-verse sup{font:800 .62em var(--ui);color:#815021;margin-right:4px}
+.comic-text{user-select:text;-webkit-user-select:text;white-space:pre-wrap}
+.comic-text[contenteditable]{outline:1px dashed #8d6a27;outline-offset:2px;background:#fff2c7;min-width:1em;display:inline}
+.comic-text[contenteditable]:empty{display:inline-block;min-width:2em}.comic-text[contenteditable]:focus{outline:2px solid #3a66ad;background:#fff}
+.comic-controls{margin-top:14px;text-align:center;color:var(--muted)}
+.comic-count{font-size:15px;font-weight:700;margin-bottom:7px}
+.comic-pages{display:flex;align-items:center;justify-content:center;gap:4px;flex-wrap:wrap}
+.comic-pages button{width:38px;height:40px;border-radius:13px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:14px;font-weight:700}
+.comic-pages button[aria-current=true]{background:var(--gold);color:var(--gold-ink);border-color:var(--gold)}
+@media(min-width:620px){.comic-grid.is-full{grid-template-columns:repeat(2,minmax(0,1fr))}.comic-grid.is-full .comic-verse{font-size:calc(17px*var(--scale))}.comic-grid.is-full.is-odd .comic-panel:first-child,.comic-grid.is-full.is-short .comic-panel{grid-column:1/-1}.comic-grid.is-full.is-odd .comic-panel:first-child .comic-overlay,.comic-grid.is-full.is-short .comic-overlay{max-width:85%;align-self:center}.comic-grid.is-full.is-odd .comic-panel:first-child .comic-verse,.comic-grid.is-full.is-short .comic-verse{font-size:calc(22px*var(--scale))}}
+@media(max-width:390px){.comic-toggle button{padding-inline:10px}.comic-caption{padding:7px 9px}.comic-pages button{width:35px}.comic-grid{gap:6px;padding:4px}}
+@media print{#comic-reader{display:none!important}#short[hidden]{display:block!important}}
+
+/* Large readings remain a single, comfortably readable column on every device. */
+.comic-panel.is-tight .comic-art img{transform:scale(1.17);transform-origin:center bottom}
+@media(min-width:620px){
+.comic-grid.is-full.is-long{grid-template-columns:minmax(0,1fr)}
+.comic-grid.is-full.is-long .comic-panel .comic-verse{font-size:calc(22px*var(--scale))}
+.comic-grid.is-full.is-long .comic-panel .comic-overlay{max-width:92%;align-self:center}
+}

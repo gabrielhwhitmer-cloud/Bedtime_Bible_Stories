@@ -37,6 +37,25 @@
  <section class="step" data-step="2" hidden aria-labelledby="h-verses">
   <h2 id="h-verses" tabindex="-1">Now the Bible words</h2>
   <p class="eyebrow">World English Bible</p>
+  <section id="comic-reader" hidden aria-label="Illustrated Scripture">
+   <div class="comic-toolbar">
+    <div id="comic-ref" class="comic-ref"></div>
+    <div class="comic-toggle" role="group" aria-label="Reading view">
+     <button type="button" id="comic-single" aria-pressed="false">Panel</button>
+     <button type="button" id="comic-full" aria-pressed="true">Full page</button>
+    </div>
+   </div>
+   <div class="comic-edit-bar">
+    <button type="button" id="comic-edit" aria-pressed="false">Edit text</button>
+    <button type="button" id="comic-reset" hidden>Reset text</button>
+   </div>
+   <p id="comic-edit-note" class="comic-edit-note" hidden>Temporary edits: tap any verse to type or paste. Exit editing restores the original Bible text.</p>
+   <div id="comic-grid" class="comic-grid"></div>
+   <div class="comic-controls" id="comic-controls">
+    <div class="comic-count" id="comic-count" aria-live="polite"></div>
+    <div class="comic-pages" id="comic-pages" aria-label="Choose a comic panel"></div>
+   </div>
+  </section>
   <div id="short"></div>
   <div class="words" id="words" hidden></div>
   <details class="full" id="full">
