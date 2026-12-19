@@ -109,7 +109,7 @@ function renderComic(){
  $('comic-reset').hidden=!comicEditing;
  const chosen=comicFull?comicPanels:[comicPanels[comicIndex]];
  for(const panel of chosen){
-  const card=document.createElement('article'); card.className='comic-panel'+(panel.tight?' is-tight':'');card.style.setProperty('--art-ratio',String(panel.ratio));card.style.setProperty('--art-reserve',String(72/panel.ratio)+'%');card.style.setProperty('--art-sky',panel.sky);
+  const card=document.createElement('article'); card.className='comic-panel'+(panel.tight?' is-tight':'');card.style.setProperty('--art-ratio',String(panel.ratio));card.style.setProperty('--art-reserve',String(72/panel.ratio)+'%');card.style.setProperty('--art-sky',panel.sky);if(panel.crop)card.style.setProperty('--art-crop',String(panel.crop));
   const art=document.createElement('div');art.className='comic-art';
   const img=document.createElement('img');img.src=panel.image;img.alt=panel.alt;img.decoding='async';img.loading=(panel===chosen[0]?'eager':'lazy');
   img.addEventListener('error',()=>{art.hidden=true},{once:true});

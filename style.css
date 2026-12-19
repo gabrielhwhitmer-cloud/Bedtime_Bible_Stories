@@ -131,7 +131,8 @@ dialog::backdrop{background:rgba(8,10,28,.75)}
 @media(max-width:619px){
  .comic-panel,.comic-grid.is-full .comic-panel{aspect-ratio:auto;min-height:0;padding:7px 7px 0}
  .comic-overlay{order:1}
- .comic-art{order:2;position:static;inset:auto;z-index:auto;width:calc(100% + 14px);margin:2px -7px 0;aspect-ratio:var(--art-ratio,4/3);flex:none}
+ .comic-art{order:2;position:relative;inset:auto;z-index:auto;width:calc(100% + 14px);margin:2px -7px 0;aspect-ratio:calc(var(--art-ratio,1.33)/(1 - var(--art-crop,0)));flex:none}
+ .comic-art img{position:absolute;left:0;bottom:0;width:100%;height:auto}
  .comic-caption.is-speech{margin-bottom:12px}
  .comic-grid.is-full.is-long .comic-panel .comic-overlay{max-width:100%}
 }

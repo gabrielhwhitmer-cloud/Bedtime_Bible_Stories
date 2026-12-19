@@ -1129,7 +1129,8 @@
           "sky": "#6fb8fc",
           "narration": [
             67
-          ]
+          ],
+          "crop": 0.331
         },
         {
           "start": 2,
@@ -1139,7 +1140,8 @@
           "speech": false,
           "ratio": 1.335079,
           "sky": "#70bafc",
-          "narration": []
+          "narration": [],
+          "crop": 0.372
         },
         {
           "start": 4,
@@ -1169,7 +1171,8 @@
           "speech": true,
           "ratio": 1.335079,
           "sky": "#78bffc",
-          "narration": []
+          "narration": [],
+          "crop": 0.295
         },
         {
           "start": 10,
@@ -1179,7 +1182,8 @@
           "speech": false,
           "ratio": 1.335079,
           "sky": "#77bdfc",
-          "narration": []
+          "narration": [],
+          "crop": 0.372
         },
         {
           "start": 12,
@@ -1189,7 +1193,8 @@
           "speech": false,
           "ratio": 1.335079,
           "sky": "#7abffc",
-          "narration": []
+          "narration": [],
+          "crop": 0.354
         }
       ]
     }
@@ -1273,7 +1278,8 @@
           "speech": false,
           "narration": [],
           "ratio": 0.912844,
-          "sky": "#6eb7fc"
+          "sky": "#6eb7fc",
+          "crop": 0.329
         },
         {
           "start": 1,
@@ -1283,7 +1289,8 @@
           "speech": false,
           "narration": [],
           "ratio": 0.914373,
-          "sky": "#6bb5fc"
+          "sky": "#6bb5fc",
+          "crop": 0.38
         },
         {
           "start": 2,
@@ -1294,7 +1301,8 @@
           "narration": [],
           "ratio": 1.412533,
           "sky": "#6abafd",
-          "tight": true
+          "tight": true,
+          "crop": 0.377
         },
         {
           "start": 3,
@@ -1304,7 +1312,8 @@
           "speech": false,
           "narration": [],
           "ratio": 1.412533,
-          "sky": "#6fbefc"
+          "sky": "#6fbefc",
+          "crop": 0.286
         },
         {
           "start": 5,
@@ -1477,7 +1486,8 @@
           "narration": [],
           "ratio": 1.387179,
           "sky": "#69b3fc",
-          "tight": true
+          "tight": true,
+          "crop": 0.266
         },
         {
           "start": 3,
@@ -1487,7 +1497,8 @@
           "speech": false,
           "narration": [],
           "ratio": 1.387179,
-          "sky": "#68b4fc"
+          "sky": "#68b4fc",
+          "crop": 0.341
         }
       ]
     },
@@ -1629,7 +1640,8 @@
           "speech": false,
           "narration": [],
           "ratio": 1.532578,
-          "sky": "#0d3080"
+          "sky": "#0d3080",
+          "crop": 0.352
         },
         {
           "start": 1,
@@ -1649,7 +1661,8 @@
           "speech": true,
           "narration": [],
           "ratio": 1.502778,
-          "sky": "#0e3080"
+          "sky": "#0e3080",
+          "crop": 0.309
         },
         {
           "start": 4,
@@ -1776,7 +1789,8 @@
           "narration": [],
           "ratio": 1.387179,
           "sky": "#69b3fc",
-          "tight": true
+          "tight": true,
+          "crop": 0.266
         },
         {
           "start": 3,
@@ -1786,7 +1800,8 @@
           "speech": false,
           "narration": [],
           "ratio": 1.387179,
-          "sky": "#68b4fc"
+          "sky": "#68b4fc",
+          "crop": 0.341
         },
         {
           "start": 5,
@@ -1816,7 +1831,8 @@
           "speech": false,
           "narration": [],
           "ratio": 1.532578,
-          "sky": "#0d3080"
+          "sky": "#0d3080",
+          "crop": 0.352
         },
         {
           "start": 8,
@@ -1836,7 +1852,8 @@
           "speech": true,
           "narration": [],
           "ratio": 1.502778,
-          "sky": "#0e3080"
+          "sky": "#0e3080",
+          "crop": 0.309
         },
         {
           "start": 11,
@@ -1858,7 +1875,8 @@
             13
           ],
           "ratio": 1.502778,
-          "sky": "#123688"
+          "sky": "#123688",
+          "crop": 0.14
         }
       ]
     },
@@ -1936,7 +1954,8 @@
           "speech": true,
           "narration": [],
           "ratio": 1.285714,
-          "sky": "#2b64d4"
+          "sky": "#2b64d4",
+          "crop": 0.295
         },
         {
           "start": 1,
@@ -1976,7 +1995,8 @@
           "speech": false,
           "narration": [],
           "ratio": 1.501961,
-          "sky": "#3a66dd"
+          "sky": "#3a66dd",
+          "crop": 0.187
         },
         {
           "start": 5,
