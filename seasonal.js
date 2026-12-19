@@ -22,6 +22,8 @@
   try { reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) {}
   /* data-calm on <html> (set by the bedtime site): snow starts off, lights glow steadily instead of flickering */
   var calm = d.hasAttribute("data-calm");
+  var lightsPaused = reduce || calm;
+  try { if (!reduce && !calm) lightsPaused = localStorage.getItem("wd-lights-motion") === "off"; } catch (e) {}
   var snowOff = calm;
   try { var sv = localStorage.getItem("wd-snow"); snowOff = calm ? sv !== "on" : sv === "off"; } catch (e) {}
 
@@ -33,6 +35,7 @@
     "cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;opacity:.8}",
     ".wd-snowbtn:hover,.wd-snowbtn:focus-visible{opacity:1;outline:2px solid #f5c542;outline-offset:2px}",
     ".wd-snowbtn[aria-pressed=false]{opacity:.55;text-decoration:line-through}",
+    ".wd-lightsbtn{left:60px}",
     /* snowy pines (winter and Christmas) */
     ".wd-scene{display:flex;align-items:flex-end;justify-content:center;gap:clamp(.1rem,2.5vw,1.4rem);margin:-1.5rem 0 .5rem;position:relative;z-index:1}",
     ".wd-scene .wd-tree{margin:0}",
@@ -169,7 +172,7 @@
         var NPAT = 6;
         function draw(now) {
           var t = (now - startT) / 1000, n = pts.length, i, p, v, r, c;
-          if (!reduce && !calm && t > nextSwitch) {
+          if (!lightsPaused && t > nextSwitch) {
             prevPat = pat;
             do { pat = Math.floor(Math.random() * NPAT); } while (pat === prevPat);
             fade = 0;
@@ -182,8 +185,7 @@
           lx.beginPath(); lx.rect(3, 3, LW - 6, LH - 6); lx.stroke();
           for (i = 0; i < n; i++) {
             c = colors[i % colors.length];
-            if (reduce) v = 0.9;
-            else if (calm) v = 0.82 + 0.1 * Math.sin(t * 0.5 + seeds[i]);
+            if (lightsPaused) v = 0.9;
             else v = level(pat, i, n, t) * fade + level(prevPat, i, n, t) * (1 - fade);
             r = LW < 600 ? 4 : 5;
             lx.globalAlpha = 0.18 * v; lx.fillStyle = c;
@@ -195,14 +197,39 @@
           }
           lx.globalAlpha = 1;
         }
-        var lastDraw = 0;
+        var lastDraw = 0, lightsRaf = 0;
         function loop(now) {
-          if (!document.hidden && now - lastDraw > 70) { lastDraw = now; draw(now); } /* about 14 steps a second */
-          if (!reduce) requestAnimationFrame(loop);
+          lightsRaf = 0;
+          if (lightsPaused || document.hidden) return;
+          if (now - lastDraw > 70) { lastDraw = now; draw(now); } /* about 14 steps a second */
+          lightsRaf = requestAnimationFrame(loop);
+        }
+        function refreshLights() {
+          if (lightsRaf) cancelAnimationFrame(lightsRaf);
+          lightsRaf = 0;
+          draw(performance.now());
+          if (!lightsPaused && !document.hidden) lightsRaf = requestAnimationFrame(loop);
         }
         build();
-        window.addEventListener("resize", function () { build(); if (reduce) draw(performance.now()); });
-        if (reduce) draw(performance.now()); else requestAnimationFrame(loop);
+        window.addEventListener("resize", function () { build(); refreshLights(); });
+        document.addEventListener("visibilitychange", refreshLights);
+        refreshLights();
+        if (!reduce && !calm) {
+          var lb = document.createElement("button");
+          lb.type = "button";
+          lb.className = "wd-snowbtn wd-lightsbtn";
+          lb.textContent = "\u2726";
+          lb.setAttribute("aria-label", "Animate Christmas lights");
+          lb.title = "Toggle Christmas light animation";
+          lb.setAttribute("aria-pressed", lightsPaused ? "false" : "true");
+          lb.addEventListener("click", function () {
+            lightsPaused = !lightsPaused;
+            try { localStorage.setItem("wd-lights-motion", lightsPaused ? "off" : "on"); } catch (e) {}
+            lb.setAttribute("aria-pressed", lightsPaused ? "false" : "true");
+            refreshLights();
+          });
+          document.body.appendChild(lb);
+        }
       }
     }
 
