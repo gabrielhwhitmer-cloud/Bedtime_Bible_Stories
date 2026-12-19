@@ -136,3 +136,4 @@ dialog::backdrop{background:rgba(8,10,28,.75)}
  .comic-caption.is-speech{margin-bottom:12px}
  .comic-grid.is-full.is-long .comic-panel .comic-overlay{max-width:100%}
 }
+html .wd-snowbtn{bottom:calc(92px + env(safe-area-inset-bottom));left:10px;width:36px;height:36px;font-size:17px}
