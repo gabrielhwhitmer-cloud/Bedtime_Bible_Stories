@@ -1,4 +1,10 @@
-:root{--bg1:#2b3470;--bg2:#151a3d;--ink:#fff6e3;--muted:#cdd3f3;--gold:#ffd37a;--gold-ink:#2a2150;--mint:#8fe3b5;--card:rgba(255,255,255,.09);--line:rgba(255,255,255,.2);--scale:1;--serif:Georgia,"Iowan Old Style","Times New Roman",serif;--ui:ui-rounded,"SF Pro Rounded","Nunito","Segoe UI",system-ui,sans-serif}
+/* Fonts shared with Whit's Den (hosted here, no outside requests) */
+@font-face{font-family:"Cinzel";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/cinzel-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Cinzel";font-weight:600;font-style:normal;font-display:swap;src:url(fonts/cinzel-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Cinzel";font-weight:700;font-style:normal;font-display:swap;src:url(fonts/cinzel-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/eb-garamond-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";font-weight:400;font-style:italic;font-display:swap;src:url(fonts/eb-garamond-latin-400-italic.woff2) format("woff2")}
+:root{--bg1:#2a1d14;--bg2:#0c0a09;--ink:#f4ead4;--muted:#b9ac95;--gold:#e5a24d;--gold-ink:#1a0f05;--mint:#a5d6a7;--card:rgba(234,223,200,.07);--line:rgba(201,164,92,.3);--scale:1;--head:"Cinzel","Trajan Pro",Georgia,serif;--serif:"EB Garamond",Georgia,"Times New Roman",serif;--ui:"EB Garamond",Georgia,"Times New Roman",serif}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;min-height:100vh;min-height:100dvh;color:var(--ink);font:18px/1.5 var(--ui);background:var(--bg2) radial-gradient(120% 70% at 50% 0,var(--bg1),var(--bg2) 70%) fixed}
@@ -137,3 +143,38 @@ dialog::backdrop{background:rgba(8,10,28,.75)}
  .comic-grid.is-full.is-long .comic-panel .comic-overlay{max-width:100%}
 }
 html .wd-snowbtn{bottom:calc(92px + env(safe-area-inset-bottom));left:10px;width:36px;height:36px;font-size:17px}
+
+/* ===== Whit's Den look: firelit study, Cinzel headings, Garamond reading text ===== */
+body{font-size:20px;background:#0c0a09 radial-gradient(1200px 520px at 50% -140px,rgba(229,144,63,.16),transparent 70%)}
+.brand{display:flex;align-items:center;gap:.65rem;font:600 1.1rem/1 var(--head);letter-spacing:.06em}
+.brand img{height:40px;width:auto}
+.top{border-bottom:1px solid rgba(201,164,92,.22);padding:8px 0 10px}
+.menu-btn,.btn,.star-btn,.comic-toggle button,.comic-edit-bar button,.small-btn{font-family:var(--head);letter-spacing:.06em}
+.menu-btn{font-weight:600;font-size:.85rem;text-transform:uppercase}
+.btn{font-weight:700;font-size:1rem;text-transform:uppercase;letter-spacing:.1em}
+.btn.primary{background:linear-gradient(180deg,#eea04c,#c9622c);border-color:#e5903f;color:#1a0f05}
+.eyebrow,.comic-brand{font-family:var(--head);font-weight:600;letter-spacing:.14em;font-size:.78rem}
+.eyebrow.week{font-family:var(--ui);letter-spacing:0;font-size:1rem}
+.step h2,.sheet h2{font-family:var(--head);font-weight:600;letter-spacing:.02em;font-size:calc(26px*var(--scale))}
+#title{font-family:var(--head);font-weight:600;letter-spacing:.01em;font-size:calc(clamp(28px,7.2vw,40px)*var(--scale))}
+.star-btn{font-weight:700;font-size:1.25rem;text-transform:uppercase}
+.passage h3,.comic-ref{font-family:var(--head);font-weight:600;letter-spacing:.06em}
+.verse sup{font-family:var(--head)}
+.dots li.now{background:var(--gold)}
+.art{border-color:rgba(201,164,92,.4);background:linear-gradient(#2a1d14,#14100c)}
+.sheet{background:#1a1511;border-color:var(--line)}
+dialog::backdrop{background:rgba(6,5,4,.8)}
+.month-nav option{color:#111}
+.day.is-complete{background:rgba(165,214,167,.18)}
+.card,.passage{position:relative;overflow:hidden}
+.bottom{background:linear-gradient(transparent,#0c0a09 38%)}
+.words{border-left-color:var(--gold)}
+.credit a{color:var(--gold)}
+.comic-pages button[aria-current=true]{background:var(--gold)}
+.star{filter:drop-shadow(0 0 8px rgba(229,162,77,.5))}
+
+/* winter + Christmas: cabin glowing behind the top of the page */
+html[data-season] body{position:relative;isolation:isolate}
+html[data-season] body::before{content:"";position:absolute;z-index:-1;top:0;left:0;right:0;height:min(340px,52vh);background:linear-gradient(180deg,rgba(12,10,9,.45) 0,#0c0a09 100%),url(assets/winter-cabin-night.webp) center 38%/cover no-repeat;pointer-events:none}
+html[data-season] .wd-night .wd-pine{width:clamp(60px,18vw,110px)}
+@media(max-width:430px){.brand{font-size:.92rem;letter-spacing:.03em;gap:.5rem}.brand img{height:34px}.brand span{white-space:nowrap}.menu-btn{padding:9px 14px;font-size:.78rem}}

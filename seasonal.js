@@ -20,8 +20,10 @@
 
   var reduce = false;
   try { reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) {}
-  var snowOff = false;
-  try { snowOff = localStorage.getItem("wd-snow") === "off"; } catch (e) {}
+  /* data-calm on <html> (set by the bedtime site): snow starts off, lights glow steadily instead of flickering */
+  var calm = d.hasAttribute("data-calm");
+  var snowOff = calm;
+  try { var sv = localStorage.getItem("wd-snow"); snowOff = calm ? sv !== "on" : sv === "off"; } catch (e) {}
 
   var css = [
     ".wd-lights{position:fixed;top:0;left:0;z-index:2147483000;pointer-events:none}",
@@ -30,7 +32,29 @@
     "border:1px solid rgba(160,185,215,.6);background:rgba(15,25,45,.72);color:#e8f1fb;font-size:19px;line-height:1;",
     "cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;opacity:.8}",
     ".wd-snowbtn:hover,.wd-snowbtn:focus-visible{opacity:1;outline:2px solid #f5c542;outline-offset:2px}",
-    ".wd-snowbtn[aria-pressed=false]{opacity:.55;text-decoration:line-through}"
+    ".wd-snowbtn[aria-pressed=false]{opacity:.55;text-decoration:line-through}",
+    /* snowy pines (winter and Christmas) */
+    ".wd-scene{display:flex;align-items:flex-end;justify-content:center;gap:clamp(.1rem,2.5vw,1.4rem);margin:-1.5rem 0 .5rem;position:relative;z-index:1}",
+    ".wd-scene .wd-tree{margin:0}",
+    ".wd-pine{width:clamp(70px,21vw,150px);height:auto;display:block;filter:drop-shadow(0 10px 16px rgba(0,0,0,.4))}",
+    ".wd-pine.flip{transform:scaleX(-1)}",
+    ".wd-night{margin:.6rem 0 0}.wd-stockings{width:min(56vw,300px);height:auto;border-radius:16px;box-shadow:0 8px 20px rgba(0,0,0,.45)}",
+    /* garland divider (Christmas only) */
+    ".wd-garland{text-align:center;margin:.2rem auto .6rem;padding:0 .6rem;pointer-events:none}",
+    ".wd-garland img{display:block;margin:0 auto;width:min(100%,900px);height:auto;filter:drop-shadow(0 6px 10px rgba(0,0,0,.35))}",
+    /* frost corner on cards and letters (Christmas only) */
+    "html[data-season=christmas] .card{position:relative}",
+    "html[data-season=christmas] .card::before,html[data-season=christmas] .relative.rounded-3xl.bg-stone-900::before{content:'';position:absolute;top:0;left:0;width:clamp(72px,24%,112px);aspect-ratio:420/452;background:url(/assets/frost-corner.webp) top left/contain no-repeat;pointer-events:none;z-index:1}",
+    "html[data-season=christmas] .relative.rounded-3xl.bg-stone-900::before{z-index:0}",
+    /* cabin art behind the inner-page headers and the top of the Den Files (winter + Christmas) */
+    "html[data-season] .kits-hero,html[data-season] .plain-hero{background-image:linear-gradient(180deg,rgba(var(--bgrgb,12,10,9),.5),rgba(var(--bgrgb,12,10,9),.88)),url(/assets/winter-cabin-dusk.webp)!important;background-size:cover!important;background-position:center 55%!important}",
+    "html[data-season][data-theme=night] .kits-hero,html[data-season][data-theme=night] .plain-hero{background-image:linear-gradient(180deg,rgba(12,10,9,.45),rgba(12,10,9,.88)),url(/assets/winter-cabin-night.webp)!important}",
+    "html[data-season] .kits-hero::after{background:none!important}",
+    "html[data-season] .min-h-screen.bg-stone-950{background-image:linear-gradient(180deg,rgba(12,10,9,.5),#0c0a09 560px),url(/assets/winter-cabin-night.webp);background-repeat:no-repeat;background-size:100% 560px,100% 560px;background-position:top center,top center}",
+    "html[data-season] .min-h-screen.bg-stone-950{background-size:100% 560px,cover}",
+    "html[data-season=christmas] img.wd-xmas-only{display:block}",
+    "html[data-season=christmas] .wd-paper{isolation:isolate}",
+    "html[data-season=christmas] .wd-paper::before{content:'';position:absolute;top:0;left:0;width:clamp(72px,22%,120px);aspect-ratio:420/452;background:url(/assets/frost-corner.webp) top left/contain no-repeat;pointer-events:none;z-index:-1;opacity:.9}"
   ].join("");
   var st = document.createElement("style");
   st.textContent = css;
@@ -42,8 +66,61 @@
   }
 
   ready(function () {
+    /* ---------- Snowy pines (winter + Christmas) with the Christmas tree between them in December ---------- */
+    var xmas = season === "christmas";
+    var pineImg = function (flip) {
+      var im = document.createElement("img");
+      im.className = "wd-pine" + (flip ? " flip" : "");
+      im.src = "/assets/winter-pine.webp"; im.width = 426; im.height = 640;
+      im.alt = ""; im.setAttribute("aria-hidden", "true"); im.loading = "lazy"; im.decoding = "async";
+      return im;
+    };
+    var hero = document.querySelector(".hero");
+    var scene = null;
+    if (hero && hero.parentNode) {
+      scene = document.createElement("div");
+      scene.className = "wd-scene";
+      scene.appendChild(pineImg(false));
+      if (xmas) {
+        var tw = document.createElement("div");
+        tw.className = "wd-tree";
+        tw.innerHTML = '<img src="/assets/christmas-tree.webp" width="240" height="360" alt="A decorated Christmas tree with lights, bows and a gold star" loading="lazy" decoding="async">';
+        scene.appendChild(tw);
+      }
+      scene.appendChild(pineImg(true));
+      hero.parentNode.insertBefore(scene, hero.nextSibling);
+    }
+    /* ---------- Bedtime site: pines (and the stockings in December) on the "Good night" step ---------- */
+    var gn = document.querySelector('.step[data-step="5"] .big.center');
+    if (gn) {
+      var gs = document.createElement("div");
+      gs.className = "wd-scene wd-night";
+      gs.appendChild(pineImg(false));
+      if (xmas) {
+        var st5 = document.createElement("img");
+        st5.className = "wd-stockings"; st5.src = "/assets/stockings-hearth.webp"; st5.width = 1200; st5.height = 800;
+        st5.alt = "Stockings hung on a stone fireplace mantel by a warm fire"; st5.loading = "lazy"; st5.decoding = "async";
+        gs.appendChild(st5);
+      }
+      gs.appendChild(pineImg(true));
+      gn.parentNode.insertBefore(gs, gn.nextSibling);
+    }
+    /* ---------- Garland divider (Christmas only) ---------- */
+    if (xmas) {
+      var gw = document.createElement("div");
+      gw.className = "wd-garland";
+      gw.setAttribute("aria-hidden", "true");
+      gw.innerHTML = '<img src="/assets/garland-strip.webp" width="1400" height="276" alt="" loading="lazy" decoding="async">';
+      var rootEl = document.getElementById("root");
+      var foot = document.querySelector(".site-footer");
+      if (scene) scene.parentNode.insertBefore(gw, scene.nextSibling);
+      else if (rootEl) rootEl.parentNode.insertBefore(gw, rootEl);
+      else if (document.querySelector(".page-hero")) { var ph = document.querySelector(".page-hero"); ph.parentNode.insertBefore(gw, ph.nextSibling); }
+      else if (document.querySelector(".app > .top")) { var tp = document.querySelector(".app > .top"); tp.parentNode.insertBefore(gw, tp.nextSibling); }
+      else if (foot) foot.parentNode.insertBefore(gw, foot);
+    }
     /* ---------- Christmas lights: a string all the way around the screen ---------- */
-    if (season === "christmas") {
+    if (xmas) {
       var lc = document.createElement("canvas");
       lc.className = "wd-lights";
       lc.setAttribute("aria-hidden", "true");
@@ -92,7 +169,7 @@
         var NPAT = 6;
         function draw(now) {
           var t = (now - startT) / 1000, n = pts.length, i, p, v, r, c;
-          if (!reduce && t > nextSwitch) {
+          if (!reduce && !calm && t > nextSwitch) {
             prevPat = pat;
             do { pat = Math.floor(Math.random() * NPAT); } while (pat === prevPat);
             fade = 0;
@@ -106,6 +183,7 @@
           for (i = 0; i < n; i++) {
             c = colors[i % colors.length];
             if (reduce) v = 0.9;
+            else if (calm) v = 0.82 + 0.1 * Math.sin(t * 0.5 + seeds[i]);
             else v = level(pat, i, n, t) * fade + level(prevPat, i, n, t) * (1 - fade);
             r = LW < 600 ? 4 : 5;
             lx.globalAlpha = 0.18 * v; lx.fillStyle = c;

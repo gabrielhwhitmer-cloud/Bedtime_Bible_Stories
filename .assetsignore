@@ -8,3 +8,8 @@
 !/images
 !/images/*
 /images/README.txt
+!/seasonal.js
+!/fonts
+!/fonts/*
+!/assets
+!/assets/*
