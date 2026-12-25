@@ -4865,7 +4865,7 @@
           "alt": "A foolish man builds a house on loose sand beside a river, quickly and carelessly. The house leans slightly.",
           "speech": false,
           "ratio": 1.5,
-          "sky": "#bfd2e0",
+          "sky": "#bcccd8",
           "narration": []
         },
         {
@@ -4875,7 +4875,7 @@
           "alt": "A big storm with dark clouds, rain and wind sweeps over the two houses. The rock-based house stands firm and dry with a family smiling inside the window, while the house on the sand wobbles and slides away in the floodwater (shown gently, nobody in it).",
           "speech": false,
           "ratio": 1.5,
-          "sky": "#758694",
+          "sky": "#a5b0b6",
           "narration": []
         }
       ]
@@ -4929,7 +4929,41 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-01-28-1.webp",
+          "alt": "A man on a village street looks at his reflection in a polished bronze mirror, then turns away.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c4cdd4",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 2,
+          "image": "images/2027-01-28-2.webp",
+          "alt": "The man walks away from the mirror, forgetting what he saw and busy with other things. A child pulls at his sleeve, but he walks on.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c8cac5",
+          "narration": []
+        },
+        {
+          "start": 3,
+          "end": 3,
+          "image": "images/2027-01-28-3.webp",
+          "alt": "A different man looks in the mirror, then rolls up his sleeves and starts helping a neighbor carry a heavy basket.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#bdd0de",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-01-29",
@@ -5107,7 +5141,71 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 5,
+          "image": "images/2027-01-29-1.webp",
+          "alt": "The Israelites grumble in the desert, hot and hungry, standing near their tents with empty cooking pots.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#bfd5e5",
+          "narration": []
+        },
+        {
+          "start": 6,
+          "end": 11,
+          "image": "images/2027-01-29-2.webp",
+          "alt": "A glowing pillar-like cloud of golden light rests over the camp. People look up in awe as God's glory shines.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#7e7b7a",
+          "narration": []
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "image": "images/2027-01-29-3.webp",
+          "alt": "In the evening, flocks of quail land all around the camp, and children happily run among them.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#68658c",
+          "narration": []
+        },
+        {
+          "start": 18,
+          "end": 23,
+          "image": "images/2027-01-29-4.webp",
+          "alt": "Early morning. Families kneel on the ground, gathering small, white, flaky manna into baskets and pots.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#dad8cc",
+          "narration": []
+        },
+        {
+          "start": 24,
+          "end": 29,
+          "image": "images/2027-01-29-5.webp",
+          "alt": "A family rests peacefully in their tent on the seventh day while neighbors do the same. Baskets of extra manna sit beside them, safe and fresh.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c8d3d8",
+          "narration": []
+        },
+        {
+          "start": 30,
+          "end": 35,
+          "image": "images/2027-01-29-6.webp",
+          "alt": "Aaron places a golden jar of manna before the ark as a reminder for future generations, while a father and young son watch.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c0c5c3",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-01-30",
