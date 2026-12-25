@@ -1408,7 +1408,61 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 4,
+          "image": "images/2027-04-09-1.webp",
+          "alt": "The garden of Eden in sunlight. The serpent whispers from the branches of the special tree to Eve, who looks thoughtful, holding a hand near the fruit.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#969a98",
+          "narration": []
+        },
+        {
+          "start": 5,
+          "end": 9,
+          "image": "images/2027-04-09-2.webp",
+          "alt": "Adam and Eve, having eaten the fruit, stand looking at each other with surprised faces. They quickly sew leaf coverings together.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#bca17b",
+          "narration": []
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "image": "images/2027-04-09-3.webp",
+          "alt": "God's glow stands among the trees at evening, as Adam and Eve peek out from behind leafy bushes.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#80807a",
+          "narration": []
+        },
+        {
+          "start": 15,
+          "end": 19,
+          "image": "images/2027-04-09-4.webp",
+          "alt": "Adam and Eve in a field of thorny bushes, working the ground with simple tools, looking tired but together.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b4b8b8",
+          "narration": []
+        },
+        {
+          "start": 20,
+          "end": 23,
+          "image": "images/2027-04-09-5.webp",
+          "alt": "God's gentle light lays animal-skin garments over Adam and Eve's shoulders, with a kind glow.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#d1bead",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-04-10",
@@ -1630,7 +1684,71 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 7,
+          "image": "images/2027-04-10-1.webp",
+          "alt": "Isaac, an old man with dim eyes, sits in his tent calling to his older son, Esau, who stands in his animal-skin cloak with a bow and quiver.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#555e7d",
+          "narration": []
+        },
+        {
+          "start": 8,
+          "end": 15,
+          "image": "images/2027-04-10-2.webp",
+          "alt": "Rebekah and young Jacob in the kitchen of the tent, preparing a pot of stew and kid skins on a table.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c79b64",
+          "narration": []
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "image": "images/2027-04-10-3.webp",
+          "alt": "Jacob stands at the entrance of Isaac's tent in Esau's clothes with fur on his arms, holding a bowl of stew, looking nervous.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#9c9484",
+          "narration": []
+        },
+        {
+          "start": 24,
+          "end": 31,
+          "image": "images/2027-04-10-4.webp",
+          "alt": "Isaac blesses Jacob with hands raised, thinking it's Esau, under a bright evening sky. Jacob kneels with eyes down, looking uneasy.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#aaafb1",
+          "narration": []
+        },
+        {
+          "start": 32,
+          "end": 38,
+          "image": "images/2027-04-10-5.webp",
+          "alt": "Esau rushes in from the field with a bowl of food and discovers what's happened, looking shocked and hurt, while old Isaac sits upset.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#684c24",
+          "narration": []
+        },
+        {
+          "start": 39,
+          "end": 45,
+          "image": "images/2027-04-10-6.webp",
+          "alt": "Rebekah warns Jacob quietly outside the tent at dusk, packing a bundle of food. Jacob, with a worried face, prepares to leave, while Esau sits alone in the distance, sad.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#656b7f",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-04-11",
@@ -1756,7 +1874,61 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 4,
+          "image": "images/2027-04-11-1.webp",
+          "alt": "Joseph stands calmly in front of Pharaoh, who sits on a golden throne with a worried face.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b2b2c2",
+          "narration": []
+        },
+        {
+          "start": 5,
+          "end": 9,
+          "image": "images/2027-04-11-2.webp",
+          "alt": "In the dream-cloud, thin cows come up out of the river and stand next to the fat ones. Pharaoh gestures in worry as Joseph listens kindly.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#bfaf96",
+          "narration": []
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "image": "images/2027-04-11-3.webp",
+          "alt": "Joseph explains to Pharaoh, gesturing with a gentle raised hand toward the sky. The dream-cloud fades.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#978c7b",
+          "narration": []
+        },
+        {
+          "start": 15,
+          "end": 18,
+          "image": "images/2027-04-11-4.webp",
+          "alt": "Joseph points to a diagram of seven wide green fields and seven barren ones, speaking calmly and clearly.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#afafa7",
+          "narration": []
+        },
+        {
+          "start": 19,
+          "end": 22,
+          "image": "images/2027-04-11-5.webp",
+          "alt": "Joseph suggests a wise plan, pointing to a map with storehouses (marked with simple shapes only).",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#8f998b",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-04-12",
