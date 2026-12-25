@@ -55,7 +55,41 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-02-01-1.webp",
+          "alt": "A shepherd (kind, weathered, with a staff) counts his flock of ninety-nine sheep at sunset, then notices one is missing and looks worried.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c1b5bf",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "image": "images/2027-02-01-2.webp",
+          "alt": "The shepherd carries the found sheep joyfully on his shoulders, smiling wide, as he walks home through the golden hills.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b2aabd",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 4,
+          "image": "images/2027-02-01-3.webp",
+          "alt": "A rooftop party at sunset. Neighbors dance and share bread, with the shepherd and his rescued sheep in the middle.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#d8cdb5",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-02-02",
@@ -121,7 +155,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-02-02-1.webp",
+          "alt": "Evening at the Sea of Galilee. Jesus climbs into a wooden fishing boat with his disciples as the sun sets in pink and gold.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b0b4c3",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "image": "images/2027-02-02-2.webp",
+          "alt": "A sudden storm. Waves splash into the small boat, wind whips the sail.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#707272",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "image": "images/2027-02-02-3.webp",
+          "alt": "Jesus stands in the boat, one hand raised calmly as the wind and the waves go still. The sea becomes smooth and silvery blue as clouds part with a ray of sunlight.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#cacfcd",
+          "narration": []
+        },
+        {
+          "start": 6,
+          "end": 6,
+          "image": "images/2027-02-02-4.webp",
+          "alt": "The disciples sit in the calm boat, whispering to each other with amazed faces while Jesus smiles gently.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#bcbdbd",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-02-03",
@@ -199,7 +277,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 2,
+          "image": "images/2027-02-03-1.webp",
+          "alt": "A hillside where Jesus sits teaching a crowd. A flock of birds soar overhead and one lands near a child.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#9ac5e7",
+          "narration": []
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "image": "images/2027-02-03-2.webp",
+          "alt": "A field of colorful wildflowers glowing in the sun, red poppies, yellow daisies, purple lilies.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#bbceda",
+          "narration": []
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "image": "images/2027-02-03-3.webp",
+          "alt": "A family sits calmly eating a simple meal outdoors while smiling at each other, relaxed, not worried.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#e1d7c0",
+          "narration": []
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "image": "images/2027-02-03-4.webp",
+          "alt": "A tidy little house at sunset at the edge of a village, a father and children walking home, a sparkling evening sky.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#807db1",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-02-04",
@@ -257,7 +379,41 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-02-04-1.webp",
+          "alt": "A young shepherd, David, beside still blue water in a green meadow. His sheep rest peacefully around him, drinking from a calm stream.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c5d8e3",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "image": "images/2027-02-04-2.webp",
+          "alt": "David walks with his sheep through a deep, shadowy valley with the shepherd's staff in hand.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#9da9ab",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "image": "images/2027-02-04-3.webp",
+          "alt": "A peaceful banquet table outside under a tree, set with bread, grapes and a cup that overflows.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#cfd0c8",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-02-05",

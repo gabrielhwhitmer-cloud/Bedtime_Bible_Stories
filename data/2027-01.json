@@ -4213,7 +4213,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 2,
+          "image": "images/2027-01-23-1.webp",
+          "alt": "Noah stands outside in the dusk, listening, as a warm golden glow shines from the sky above him.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#81787b",
+          "narration": []
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "image": "images/2027-01-23-2.webp",
+          "alt": "Noah and his sons measure and cut great beams for the ark, with a half-built enormous wooden ship behind them.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#e5d8bd",
+          "narration": []
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "image": "images/2027-01-23-3.webp",
+          "alt": "A line of animals, two by two, waits on a hillside near the ark: elephants, lions, zebras, birds, bunnies.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c6d3d7",
+          "narration": []
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "image": "images/2027-01-23-4.webp",
+          "alt": "Noah and his family carry baskets of food and grain into the ark, stacking it carefully in the hold.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#95a7b6",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-01-24",
@@ -4419,7 +4463,71 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 6,
+          "image": "images/2027-01-24-1.webp",
+          "alt": "Jonah in a dark-blue cloak boards a ship at the harbor, looking away from a bright golden glow in the sky.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#908f88",
+          "narration": []
+        },
+        {
+          "start": 7,
+          "end": 12,
+          "image": "images/2027-01-24-2.webp",
+          "alt": "The sailors pull ropes and wake Jonah. Jonah stands at the deck, sincerely and sadly telling them the truth, pointing at the stormy sea.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#a2a49f",
+          "narration": []
+        },
+        {
+          "start": 13,
+          "end": 18,
+          "image": "images/2027-01-24-3.webp",
+          "alt": "The calm that returns: the sea is still and a huge friendly fish glides up from the deep in a bubble of silver light.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b1b9be",
+          "narration": []
+        },
+        {
+          "start": 19,
+          "end": 24,
+          "image": "images/2027-01-24-4.webp",
+          "alt": "Inside the fish, Jonah kneels and prays in a cozy glowing space, bubbles around him. A faint golden light shines from above through the water.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#a6b2ab",
+          "narration": []
+        },
+        {
+          "start": 25,
+          "end": 30,
+          "image": "images/2027-01-24-5.webp",
+          "alt": "The fish gently deposits Jonah onto a sunny beach. Jonah sits up, soaked and amazed, looking toward a far-off big city.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#8baac4",
+          "narration": []
+        },
+        {
+          "start": 31,
+          "end": 36,
+          "image": "images/2027-01-24-6.webp",
+          "alt": "Jonah stands at a city gate in Nineveh speaking to a gathering crowd. People, from rich to poor, kneel, humble and sorry, wearing rough cloth.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c2b9a9",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-01-25",
@@ -4509,7 +4617,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 3,
+          "image": "images/2027-01-25-1.webp",
+          "alt": "Naaman, a strong Syrian army commander in bronze armor, stands gloomily before his house with a small cloth covering his arm.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#a8a39d",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 7,
+          "image": "images/2027-01-25-2.webp",
+          "alt": "Naaman travels in a caravan with horses, chariots and gifts of silver and gold toward Israel.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#a2c5cc",
+          "narration": []
+        },
+        {
+          "start": 8,
+          "end": 10,
+          "image": "images/2027-01-25-3.webp",
+          "alt": "Naaman's chariot stops outside the humble house of the prophet Elisha. A messenger comes out to tell him to wash in the river.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c0c6c8",
+          "narration": []
+        },
+        {
+          "start": 11,
+          "end": 13,
+          "image": "images/2027-01-25-4.webp",
+          "alt": "Naaman dips into the muddy, gentle Jordan River seven times while his servants watch from the shore with smiles.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b3c1ca",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-01-26",
@@ -4599,7 +4751,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 3,
+          "image": "images/2027-01-26-1.webp",
+          "alt": "Mary, a young girl with a sky-blue head covering, sits quietly with her sewing outside her home in Nazareth in the soft afternoon sun.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c9ccc4",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "image": "images/2027-01-26-2.webp",
+          "alt": "Close on Mary and Gabriel. Gabriel gestures kindly.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#bfbb95",
+          "narration": []
+        },
+        {
+          "start": 7,
+          "end": 9,
+          "image": "images/2027-01-26-3.webp",
+          "alt": "Mary asks Gabriel a question, her hands open and her head tilted. Gabriel answers gently with one hand raised and a warm, bright light shining on both of them.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#cdc4b0",
+          "narration": []
+        },
+        {
+          "start": 10,
+          "end": 12,
+          "image": "images/2027-01-26-4.webp",
+          "alt": "Mary kneels with open hands and a peaceful smile, while Gabriel turns to leave, his wings fading into golden mist.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#8f8aa0",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-01-27",
@@ -4649,7 +4845,41 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-01-27-1.webp",
+          "alt": "A wise man builds a sturdy stone house on a big rock, with his hammer and a smile. Jesus watches gently from a hill as people listen around him.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b4cbd8",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 2,
+          "image": "images/2027-01-27-2.webp",
+          "alt": "A foolish man builds a house on loose sand beside a river, quickly and carelessly. The house leans slightly.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#bfd2e0",
+          "narration": []
+        },
+        {
+          "start": 3,
+          "end": 3,
+          "image": "images/2027-01-27-3.webp",
+          "alt": "A big storm with dark clouds, rain and wind sweeps over the two houses. The rock-based house stands firm and dry with a family smiling inside the window, while the house on the sand wobbles and slides away in the floodwater (shown gently, nobody in it).",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#758694",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-01-28",
