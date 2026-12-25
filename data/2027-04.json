@@ -1922,7 +1922,41 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-04-14-1.webp",
+          "alt": "Jesus sits on a hillside teaching a crowd, holding up one open hand in a gentle gesture. A man in the crowd raises his right hand as if making a big promise, and Jesus smiles patiently.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#babec4",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "image": "images/2027-04-14-2.webp",
+          "alt": "A child points at the sky, then the earth, then her own head, counting what she can't swear by.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c4b59b",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 4,
+          "image": "images/2027-04-14-3.webp",
+          "alt": "Two friends shake hands honestly in a marketplace, with simple smiles. One says yes, the other nods.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#aaadc0",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-04-15",
