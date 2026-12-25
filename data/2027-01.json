@@ -199,7 +199,7 @@
           "alt": "Sea and sky filled with life. Whales, dolphins and colorful fish leap through sparkling blue water in the foreground.",
           "speech": false,
           "ratio": 1.5,
-          "sky": "#9fc2d9",
+          "sky": "#9fc2da",
           "narration": []
         },
         {
@@ -827,7 +827,7 @@
           "alt": "A grassy hillside where Jesus sits with a small crowd of listeners. A little brown sparrow rests on his open hand while a child gently touches its wing.",
           "speech": false,
           "ratio": 1.5,
-          "sky": "#a4afa7",
+          "sky": "#f2dfb4",
           "narration": []
         },
         {
@@ -1395,7 +1395,7 @@
           "alt": "Noah and his sons build the enormous wooden ark on dry land, with ladders, ropes and timber everywhere.",
           "speech": false,
           "ratio": 1.5,
-          "sky": "#5ea0d5",
+          "sky": "#5da0d4",
           "narration": []
         },
         {
@@ -1415,7 +1415,7 @@
           "alt": "The ark floats alone on a vast, gray-blue sea under heavy clouds, then rests safely on a mountain peak as the sky begins to clear.",
           "speech": false,
           "ratio": 1.5,
-          "sky": "#8a898f",
+          "sky": "#8a898e",
           "narration": []
         },
         {
@@ -1655,7 +1655,7 @@
           "alt": "Three travelers sit with Abraham at a table under big oak trees. Behind the tent flap, Sarah, elderly and graceful, listens and covers her mouth to hide a laugh.",
           "speech": false,
           "ratio": 1.5,
-          "sky": "#544a1f",
+          "sky": "#544b20",
           "narration": []
         },
         {
@@ -1665,7 +1665,7 @@
           "alt": "The chief visitor, glowing softly, looks kindly toward the tent. Sarah steps out, embarrassed and blushing.",
           "speech": false,
           "ratio": 1.5,
-          "sky": "#6a5e7e",
+          "sky": "#6a5e7d",
           "narration": []
         },
         {
@@ -1785,7 +1785,7 @@
           "alt": "Jacob, a young traveler with a staff, sleeps on bare ground at night with a stone for a pillow.",
           "speech": false,
           "ratio": 1.5,
-          "sky": "#44423e",
+          "sky": "#44423d",
           "narration": []
         },
         {
@@ -1795,7 +1795,7 @@
           "alt": "Jacob wakes with wide, amazed eyes, sitting up under the stars. The glowing stairway fades into the sky.",
           "speech": false,
           "ratio": 1.5,
-          "sky": "#282e3d",
+          "sky": "#272e3d",
           "narration": []
         },
         {
@@ -1815,7 +1815,7 @@
           "alt": "Jacob kneels in prayer beside the stone pillar as the sun rises, his travel bag and staff beside him.",
           "speech": false,
           "ratio": 1.5,
-          "sky": "#b7b2bf",
+          "sky": "#b7b3bf",
           "narration": []
         }
       ]
@@ -1915,7 +1915,7 @@
           "alt": "Moses, in a brown robe and holding a tall staff, tends sheep beneath rocky Mount Horeb. He stops and stares at a bush burning with golden flames that never burn it up.",
           "speech": false,
           "ratio": 1.5,
-          "sky": "#afbec4",
+          "sky": "#afbec3",
           "narration": []
         },
         {
@@ -1945,7 +1945,7 @@
           "alt": "Moses stands small and unsure before the glowing bush, his staff in hand. Golden light surrounds him with comfort and strength.",
           "speech": false,
           "ratio": 1.5,
-          "sky": "#c7baa1",
+          "sky": "#c7bba1",
           "narration": []
         }
       ]
@@ -2177,7 +2177,7 @@
           "alt": "The priests, carrying the golden ark on poles, walk forward to the edge of the rushing river, while the people wait quietly a good distance behind.",
           "speech": false,
           "ratio": 1.5,
-          "sky": "#b3c3c8",
+          "sky": "#b3c3c7",
           "narration": []
         },
         {
@@ -2207,7 +2207,7 @@
           "alt": "Long lines of Israelites, soldiers and families cross together on dry ground. As the last priests lift the ark onto the far bank, the river rushes gently back behind them, sparkling in the sun.",
           "speech": false,
           "ratio": 1.5,
-          "sky": "#c6cbc5",
+          "sky": "#c5cbc5",
           "narration": []
         },
         {
@@ -2305,7 +2305,7 @@
           "alt": "Inside the city, bright gardens and streets glow with flowers. People celebrate under a sky full of golden light.",
           "speech": false,
           "ratio": 1.5,
-          "sky": "#dad8c8",
+          "sky": "#dad9c8",
           "narration": []
         }
       ]
@@ -2595,7 +2595,7 @@
           "alt": "David, a young shepherd boy with reddish-brown hair, arrives at the army camp carrying a basket of bread and cheese for his brothers.",
           "speech": false,
           "ratio": 1.5,
-          "sky": "#bacad7",
+          "sky": "#bacbd7",
           "narration": []
         },
         {
@@ -3118,7 +3118,7 @@
           "alt": "Morning. Daniel stands unhurt in the lion den with a tall, glowing angel beside him.",
           "speech": false,
           "ratio": 1.5,
-          "sky": "#8d8f8a",
+          "sky": "#8d908a",
           "narration": []
         },
         {
@@ -3128,7 +3128,7 @@
           "alt": "King Darius writes a message while excited helpers hold scrolls (blank). In the background, people of all nations celebrate in the palace courtyard.",
           "speech": false,
           "ratio": 1.5,
-          "sky": "#987846",
+          "sky": "#987845",
           "narration": []
         }
       ]
@@ -3286,7 +3286,71 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 4,
+          "image": "images/2027-01-18-1.webp",
+          "alt": "A giant golden statue (a plain tall figure of gold) stands on a plain outside Babylon, gleaming in the sun.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c4c2b8",
+          "narration": []
+        },
+        {
+          "start": 5,
+          "end": 9,
+          "image": "images/2027-01-18-2.webp",
+          "alt": "The crowd bows low to the ground in front of the golden statue as musicians play. Three young men in neat Babylonian robes (Shadrach, Meshach and Abednego) stay standing tall in the crowd, calm and respectful.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#cccec5",
+          "narration": []
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "image": "images/2027-01-18-3.webp",
+          "alt": "King Nebuchadnezzar, in an elaborate red and gold robe, looks angry and puzzled as an official points to the three friends.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#d9c39f",
+          "narration": []
+        },
+        {
+          "start": 15,
+          "end": 19,
+          "image": "images/2027-01-18-4.webp",
+          "alt": "The three friends stand brave and gentle before the king, standing side by side with their heads high.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#bfc9cc",
+          "narration": []
+        },
+        {
+          "start": 20,
+          "end": 24,
+          "image": "images/2027-01-18-5.webp",
+          "alt": "The king looks into the glowing furnace with astonished eyes. In the fire, three friends walk calmly with a fourth glowing, kind figure (a shining angel) beside them.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b9b3a6",
+          "narration": []
+        },
+        {
+          "start": 25,
+          "end": 29,
+          "image": "images/2027-01-18-6.webp",
+          "alt": "The three friends step safely out of the furnace, completely unharmed with fresh, clean robes.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#97bad9",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-01-19",
@@ -3585,7 +3649,81 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 9,
+          "image": "images/2027-01-19-1.webp",
+          "alt": "A gloomy countryside. Israelite farmers hide their grain in caves from raiding bands of Midianites (shown at a distance on camels, not scary).",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#95989b",
+          "narration": []
+        },
+        {
+          "start": 10,
+          "end": 19,
+          "image": "images/2027-01-19-2.webp",
+          "alt": "Gideon, a young farmer, threshing wheat secretly in a winepress. Beneath a big oak tree sits God's angel, glowing softly and smiling kindly.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#727459",
+          "narration": []
+        },
+        {
+          "start": 20,
+          "end": 28,
+          "image": "images/2027-01-19-3.webp",
+          "alt": "At night, Gideon with a few helpers tears down a stone altar of a false god in a hillside town, and builds a simple altar to God.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#233851",
+          "narration": []
+        },
+        {
+          "start": 29,
+          "end": 37,
+          "image": "images/2027-01-19-4.webp",
+          "alt": "Gideon kneels outdoors at dawn beside a woolly fleece laid on the grass, wet with dew while the ground around it is dry.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#cad0d0",
+          "narration": []
+        },
+        {
+          "start": 38,
+          "end": 46,
+          "image": "images/2027-01-19-5.webp",
+          "alt": "A huge army encamped beside a spring. Most soldiers walk home, a small group remains.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#9eb4c5",
+          "narration": []
+        },
+        {
+          "start": 47,
+          "end": 55,
+          "image": "images/2027-01-19-6.webp",
+          "alt": "Night. Gideon's small band of 300 men stand around the sleeping enemy camp on the valley floor below, each holding a clay pitcher with torch light inside.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#0b2243",
+          "narration": []
+        },
+        {
+          "start": 56,
+          "end": 64,
+          "image": "images/2027-01-19-7.webp",
+          "alt": "The three hundred men smash their pitchers, flaming torches blazing and trumpets blasting, around the dark enemy camp.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#071529",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-01-20",
@@ -3671,7 +3809,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 2,
+          "image": "images/2027-01-20-1.webp",
+          "alt": "Evening on the Sea of Galilee. The disciples row a small wooden boat across choppy dark waves under a stormy sky, while Jesus, far behind, prays on a quiet hillside against a pink and purple sunset.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#68608d",
+          "narration": []
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "image": "images/2027-01-20-2.webp",
+          "alt": "In the darkness before dawn, Jesus walks on the sea toward the boat across rippling waves under a silver moon.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#273441",
+          "narration": []
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "image": "images/2027-01-20-3.webp",
+          "alt": "Peter, in his brown tunic, steps out of the boat onto the water toward Jesus, face full of bold faith, then notices the high waves and begins to sink, his hands reaching out, \"Lord, save me.\" Dramatic sky.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#95a1a7",
+          "narration": []
+        },
+        {
+          "start": 9,
+          "end": 11,
+          "image": "images/2027-01-20-4.webp",
+          "alt": "Jesus holds Peter's hand and lifts him up out of the water while the disciples in the boat bow in worship.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#9cabb8",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-01-21",
@@ -3737,7 +3919,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 2,
+          "image": "images/2027-01-21-1.webp",
+          "alt": "Joshua, a strong, thoughtful leader, stands on a hill looking across the Jordan River into the Promised Land, with God's warm golden light shining gently from the sky above.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#bfb39c",
+          "narration": []
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "image": "images/2027-01-21-2.webp",
+          "alt": "A wide, glowing view of the promised land: green hills, desert, distant mountains and the sea, all bathed in golden light.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#dbd1b4",
+          "narration": []
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "image": "images/2027-01-21-3.webp",
+          "alt": "Joshua stands tall with courage, one fist closed, the golden light on his face. Behind him a line of confident Israelite soldiers.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#bfb8b4",
+          "narration": []
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "image": "images/2027-01-21-4.webp",
+          "alt": "Joshua reads from a scroll (blank) by lamplight in his tent, a quiet, thoughtful moment. Outside the tent, the camp is peaceful under the stars.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#433b34",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-01-22",
@@ -3855,7 +4081,61 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 4,
+          "image": "images/2027-01-22-1.webp",
+          "alt": "Young Samuel, a boy in a small white linen robe, lies on his mat in the temple at night near the lit golden lamp.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#32302d",
+          "narration": []
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "image": "images/2027-01-22-2.webp",
+          "alt": "Samuel runs to old Eli in the dimly lit temple, shaking him awake with a puzzled face. Eli, rubbing his eyes, shakes his head.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#222c38",
+          "narration": []
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "image": "images/2027-01-22-3.webp",
+          "alt": "Samuel lies in his bed as a warm golden glow fills the temple room, calling him by name. His eyes are wide and sparkling with wonder and a little fear.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#5f4121",
+          "narration": []
+        },
+        {
+          "start": 13,
+          "end": 16,
+          "image": "images/2027-01-22-4.webp",
+          "alt": "Samuel sits alone thoughtfully in the early morning, opening the temple doors as pale sunlight comes in.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#443c30",
+          "narration": []
+        },
+        {
+          "start": 17,
+          "end": 20,
+          "image": "images/2027-01-22-5.webp",
+          "alt": "Grown-up Samuel as a young man stands in front of the people as a trusted prophet, gentle and wise.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#dfddd5",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-01-23",
