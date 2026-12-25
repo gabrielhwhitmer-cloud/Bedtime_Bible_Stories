@@ -91,7 +91,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 3,
+          "image": "images/2027-04-01-1.webp",
+          "alt": "Early morning on the Sea of Galilee. Peter, John, Thomas and other disciples sit in a wooden fishing boat with empty nets, tired after a night of no fish.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#d4d2d4",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 7,
+          "image": "images/2027-04-01-2.webp",
+          "alt": "Jesus calls from the shore, and the disciples cast their net on the right side of the boat.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#ced1ce",
+          "narration": []
+        },
+        {
+          "start": 8,
+          "end": 10,
+          "image": "images/2027-04-01-3.webp",
+          "alt": "On the beach, a small charcoal fire with fish and bread cooking. Peter hauls a huge net full of fish onto the sand while others pull on it.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c5bdca",
+          "narration": []
+        },
+        {
+          "start": 11,
+          "end": 13,
+          "image": "images/2027-04-01-4.webp",
+          "alt": "Jesus kneels beside the fire handing bread and fish to his disciples, who sit on the sand, smiling quietly and happily.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#bec8ca",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-04-02",
@@ -892,7 +936,31 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-04-05-1.webp",
+          "alt": "A farmer stands in a bare field with an empty fig tree behind him and no cattle in the barn, looking up at the sky with a calm, thankful smile and open arms.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b9c1ca",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 2,
+          "image": "images/2027-04-05-2.webp",
+          "alt": "A deer leaps lightly across a high mountain path at sunrise, strong and sure-footed. A golden glow of dawn warms the hills.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c8c8c2",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-04-06",
