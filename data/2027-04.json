@@ -3074,7 +3074,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 2,
+          "image": "images/2027-04-19-1.webp",
+          "alt": "Simeon, an old man with a long white beard in a cream robe and striped prayer shawl, walks slowly through a temple courtyard, led by a gentle glow of light.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b4b9b8",
+          "narration": []
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "image": "images/2027-04-19-2.webp",
+          "alt": "Simeon cradles baby Jesus tenderly in his arms, smiling with tears of joy, while Mary and Joseph stand close, watching with gentle faces.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c8ac7c",
+          "narration": []
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "image": "images/2027-04-19-3.webp",
+          "alt": "A beam of golden light spreads from baby Jesus and Simeon through the temple doors out to a street full of people of many nations, who look up in joy.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#6d6961",
+          "narration": []
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "image": "images/2027-04-19-4.webp",
+          "alt": "Simeon blesses Mary and Joseph with a raised hand, looking at Mary with great tenderness and a little sadness.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#cdad71",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-04-20",
@@ -3162,7 +3206,31 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 0,
+          "image": "images/2027-04-21-1.webp",
+          "alt": "A farmer stands in a field of freshly planted rows, looking up at a gray sky, waiting for the rain.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#0a193a",
+          "narration": []
+        },
+        {
+          "start": 1,
+          "end": 1,
+          "image": "images/2027-04-21-2.webp",
+          "alt": "The early rain begins to fall in sunshine, making a rainbow over a green field, as the farmer and his daughter spread their arms and laugh.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#725637",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-04-22",
@@ -3196,7 +3264,21 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 0,
+          "image": "images/2027-04-22-1.webp",
+          "alt": "A mother patiently teaches her little son to tie his sandal, smiling kindly and calmly as he tries again and again, while sunlight streams through the window of a cozy stone house.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#1d2533",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-04-23",
