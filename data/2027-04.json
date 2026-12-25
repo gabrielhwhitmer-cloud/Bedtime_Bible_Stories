@@ -2026,7 +2026,61 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 3,
+          "image": "images/2027-04-12-1.webp",
+          "alt": "A messenger urges the prophet Micaiah on a palace road, while behind them King Ahab and King Jehoshaphat sit on thrones at a gate, surrounded by cheerful prophets in colorful robes.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b4afa1",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "image": "images/2027-04-12-2.webp",
+          "alt": "Micaiah stands in front of the two kings, looking thoughtful and brave as he describes a vision.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#dcdccf",
+          "narration": []
+        },
+        {
+          "start": 7,
+          "end": 9,
+          "image": "images/2027-04-12-3.webp",
+          "alt": "A heavenly vision glows above Micaiah: golden light of God's court with glowing angels in discussion, shown gently.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#cbc4a8",
+          "narration": []
+        },
+        {
+          "start": 10,
+          "end": 12,
+          "image": "images/2027-04-12-4.webp",
+          "alt": "A false prophet in a fancy robe with horns on his hat (gently comical) steps toward Micaiah angrily, as Micaiah stands steady and honest.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#949ea5",
+          "narration": []
+        },
+        {
+          "start": 13,
+          "end": 15,
+          "image": "images/2027-04-12-5.webp",
+          "alt": "Guards take Micaiah away calmly to a plain room, and he stands tall and truthful as he turns to the crowd and calls out to them.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#999c96",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-04-13",
@@ -2104,7 +2158,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 2,
+          "image": "images/2027-04-13-1.webp",
+          "alt": "In an early church gathering in Jerusalem, believers happily lay gifts at the apostles' feet.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#bec4c6",
+          "narration": []
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "image": "images/2027-04-13-2.webp",
+          "alt": "Peter speaks gently but seriously to Ananias, who looks ashamed, covering his face. The believers gather around in a hush.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#cfdce6",
+          "narration": []
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "image": "images/2027-04-13-3.webp",
+          "alt": "Later, Sapphira walks in nervously, with her hands folded, and Peter asks her a question. She glances away, uneasy.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#d7ceb9",
+          "narration": []
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "image": "images/2027-04-13-4.webp",
+          "alt": "The believers stand quietly together in the sunlit courtyard, a respectful hush filling the room.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#acb3a9",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-04-14",
@@ -2310,7 +2408,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-04-16-1.webp",
+          "alt": "Sarah, an elderly woman with silver hair and a light-blue veil, sits happily at the door of her tent, rocking a tiny newborn.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#968263",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "image": "images/2027-04-16-2.webp",
+          "alt": "Abraham gently lifts baby Isaac toward the sky outside the tent at sunrise, smiling with tears of joy, as Sarah watches.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c1b7a8",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "image": "images/2027-04-16-3.webp",
+          "alt": "Abraham sits on a stone with a wide, grateful smile while Sarah laughs and bounces baby Isaac on her knee.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#ead9b7",
+          "narration": []
+        },
+        {
+          "start": 6,
+          "end": 6,
+          "image": "images/2027-04-16-4.webp",
+          "alt": "Sarah, with a twinkle in her eyes and delight on her face, nurses her baby in the shade of an oak tree, while Abraham puts his arm around her.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#736e46",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-04-17",
@@ -2408,7 +2550,61 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 3,
+          "image": "images/2027-04-17-1.webp",
+          "alt": "Jacob stands with Laban, Rachel's father, in a courtyard outside a stone house, talking about payment for his work.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#ced3ce",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "image": "images/2027-04-17-2.webp",
+          "alt": "Jacob works hard in the hot sun as a shepherd, carrying a lamb and caring for flocks across the green hills.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#e4e3d8",
+          "narration": []
+        },
+        {
+          "start": 7,
+          "end": 9,
+          "image": "images/2027-04-17-3.webp",
+          "alt": "A wedding feast in the evening with lanterns, tables of food, musicians and dancers. The bride is veiled from head to toe.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#7777ab",
+          "narration": []
+        },
+        {
+          "start": 10,
+          "end": 12,
+          "image": "images/2027-04-17-4.webp",
+          "alt": "The next morning, Jacob looks surprised as he sees the bride's face revealed in the light and realizes it is Leah, Rachel's older sister.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#413221",
+          "narration": []
+        },
+        {
+          "start": 13,
+          "end": 15,
+          "image": "images/2027-04-17-5.webp",
+          "alt": "Jacob and Rachel together, standing in the fields with their sheep, smiling and holding hands, years later.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#d9d9d0",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-04-18",
