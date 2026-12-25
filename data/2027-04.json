@@ -1110,7 +1110,71 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 4,
+          "image": "images/2027-04-06-1.webp",
+          "alt": "The village of Bethany. Jesus and his disciples arrive on a dusty road.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b5b4ab",
+          "narration": []
+        },
+        {
+          "start": 5,
+          "end": 9,
+          "image": "images/2027-04-06-2.webp",
+          "alt": "Martha and Jesus talk on the road. Martha looks up with sad but hopeful eyes, and Jesus speaks gently with a hand raised toward the sky.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c6c9c8",
+          "narration": []
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "image": "images/2027-04-06-3.webp",
+          "alt": "Martha hurries back to the house to call Mary, whispering in her ear. Mary rises quickly from the circle of mourners and runs out.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#aeac9b",
+          "narration": []
+        },
+        {
+          "start": 15,
+          "end": 19,
+          "image": "images/2027-04-06-4.webp",
+          "alt": "Mary falls at Jesus's feet, crying. Jesus looks at her with deep sorrow and compassion, and a single tear rolls down his cheek.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b2b5aa",
+          "narration": []
+        },
+        {
+          "start": 20,
+          "end": 23,
+          "image": "images/2027-04-06-5.webp",
+          "alt": "Jesus stands near a stone tomb in a rocky hillside, tears in his eyes, while neighbors stand around in concern.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#cbcfcf",
+          "narration": []
+        },
+        {
+          "start": 24,
+          "end": 27,
+          "image": "images/2027-04-06-6.webp",
+          "alt": "The stone is rolled away. Jesus looks up toward heaven with a calm, loving face and calls out.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c4ced3",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-04-07",
