@@ -159,7 +159,71 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 5,
+          "image": "images/2027-01-01-1.webp",
+          "alt": "The very beginning of creation. A vast, quiet cosmos of deep blue-black swirling waters.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#01226c",
+          "narration": []
+        },
+        {
+          "start": 6,
+          "end": 10,
+          "image": "images/2027-01-01-2.webp",
+          "alt": "A huge open sky arching over a new world. Rolling waves meet a dry, rocky shore as the first land rises from the sea, mountains and green hills just appearing, water sparkling and spilling off the rocks.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#399df1",
+          "narration": []
+        },
+        {
+          "start": 11,
+          "end": 15,
+          "image": "images/2027-01-01-3.webp",
+          "alt": "The first green meadows. Grass, flowers, and tall fruit trees burst out of the ground in rich colors.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#7399e7",
+          "narration": []
+        },
+        {
+          "start": 16,
+          "end": 20,
+          "image": "images/2027-01-01-4.webp",
+          "alt": "Sea and sky filled with life. Whales, dolphins and colorful fish leap through sparkling blue water in the foreground.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#2583e9",
+          "narration": []
+        },
+        {
+          "start": 21,
+          "end": 25,
+          "image": "images/2027-01-01-5.webp",
+          "alt": "A green valley full of land animals living together peacefully: lions, deer, sheep, elephants, a giraffe, rabbits and a turtle.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#5aaffd",
+          "narration": []
+        },
+        {
+          "start": 26,
+          "end": 30,
+          "image": "images/2027-01-01-6.webp",
+          "alt": "A beautiful garden in golden sunset light. Adam and Eve (leaf and animal-skin garments) stand together smiling, hand in hand, among gentle animals, flowers and fruit trees.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#dec2cb",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-01-02",
@@ -201,7 +265,31 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 0,
+          "image": "images/2027-01-02-1.webp",
+          "alt": "A cozy stone house in warm lamplight. A young mother and father gaze lovingly at their newborn baby, a tiny hand wrapped around the father's finger.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#715f4a",
+          "narration": []
+        },
+        {
+          "start": 1,
+          "end": 1,
+          "image": "images/2027-01-02-2.webp",
+          "alt": "A smiling five-year-old child with dark curly hair stands on a green hillside holding up their own hands in wonder, wildflowers and butterflies all around, a bright sunny sky behind.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#7bc1e1",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-01-03",
@@ -449,7 +537,71 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 8,
+          "image": "images/2027-01-03-1.webp",
+          "alt": "The Garden of Eden at dawn. Adam sits up on soft earth as a warm golden light breathes life into him.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#67725a",
+          "narration": []
+        },
+        {
+          "start": 9,
+          "end": 16,
+          "image": "images/2027-01-03-2.webp",
+          "alt": "A river flows through Eden and splits into four shining streams. Adam gently tends the garden with a small wooden tool, animals nearby.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#ccab57",
+          "narration": []
+        },
+        {
+          "start": 17,
+          "end": 24,
+          "image": "images/2027-01-03-3.webp",
+          "alt": "Adam meets Eve. They stand together with joy in a flowering garden, holding hands, surrounded by gentle animals he has named: a lion lying down, deer, a leopard cub, bright birds.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#949787",
+          "narration": []
+        },
+        {
+          "start": 25,
+          "end": 32,
+          "image": "images/2027-01-03-4.webp",
+          "alt": "The serpent, a long, sly green snake coiled in the branches of the special tree, whispers to Eve.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#7a7542",
+          "narration": []
+        },
+        {
+          "start": 33,
+          "end": 40,
+          "image": "images/2027-01-03-5.webp",
+          "alt": "Evening in the garden. A soft golden glow of God's presence walks gently through the trees.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#222a1f",
+          "narration": []
+        },
+        {
+          "start": 41,
+          "end": 48,
+          "image": "images/2027-01-03-6.webp",
+          "alt": "Adam and Eve, now in animal-skin garments, walk hand in hand out through the garden gate at sunset.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#7e6e60",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-01-04",
@@ -499,7 +651,31 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-01-04-1.webp",
+          "alt": "A wide, peaceful view of the finished earth at golden evening: green mountains, shining seas, forests and meadows full of animals and birds.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#e5c786",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 2,
+          "image": "images/2027-01-04-2.webp",
+          "alt": "A quiet day of rest. Adam and Eve relax on soft grass beside a calm stream, a lion and lamb asleep nearby, birds dozing in the trees.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#2b3649",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-01-05",
@@ -557,7 +733,41 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-01-05-1.webp",
+          "alt": "A young shepherd boy sits on a hilltop at dusk, looking up at a huge sky of glowing pink clouds and the first sparkling stars.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#4b4480",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 2,
+          "image": "images/2027-01-05-2.webp",
+          "alt": "A silent desert night under a glittering river of stars, with soft whispers of golden dust floating across the sky.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#111a33",
+          "narration": []
+        },
+        {
+          "start": 3,
+          "end": 3,
+          "image": "images/2027-01-05-3.webp",
+          "alt": "A glorious sunrise spreading across the whole world: mountains, rivers, a seashore, a far-off village.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#baa391",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-01-06",
@@ -607,7 +817,31 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-01-06-1.webp",
+          "alt": "A grassy hillside where Jesus sits with a small crowd of listeners. A little brown sparrow rests on his open hand while a child gently touches its wing.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#a4afa7",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 2,
+          "image": "images/2027-01-06-2.webp",
+          "alt": "A cozy nest tucked under the roof of a village house, with baby sparrows being fed by their mother.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#93866d",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-01-07",
@@ -661,7 +895,41 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-01-07-1.webp",
+          "alt": "A joyful crowd of villagers walks along a path toward a temple gate, singing and clapping, a girl with a tambourine, a boy playing a reed flute, hands lifted high.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#6fa7ad",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "image": "images/2027-01-07-2.webp",
+          "alt": "A shepherd leads a flock of sheep through a stone gate while grateful people follow behind, carrying baskets of fruit and bread as thank offerings.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#9bb4b7",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 4,
+          "image": "images/2027-01-07-3.webp",
+          "alt": "Sunrise over the hills around Jerusalem. All the people gather outside the temple with their hands lifted in thanks.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#aeb3ac",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-01-08",
