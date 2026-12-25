@@ -63,7 +63,41 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-03-01-1.webp",
+          "alt": "A hillside at dawn where Jesus sits with his disciples, hands open in a prayer. Sunbeams rise over the hills behind them.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c6c9c8",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "image": "images/2027-03-01-2.webp",
+          "alt": "A family at a simple table with a loaf of bread, sharing it, a mother handing a piece to a child.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#adb7a9",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 4,
+          "image": "images/2027-03-01-3.webp",
+          "alt": "A young shepherd boy walks safely along a high path, an angel-like soft glow near him protecting him from a shadowy cliff edge.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#a7a6a2",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-03-02",
@@ -113,7 +147,41 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-03-02-1.webp",
+          "alt": "Before dawn, Jesus walks alone up a quiet hillside in a gentle blue-gray light while the village sleeps below.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#596171",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "image": "images/2027-03-02-2.webp",
+          "alt": "The disciples find Jesus on the hill at sunrise, calling to him excitedly. A crowd gathers in the distance.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#d0d5d6",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 4,
+          "image": "images/2027-03-02-3.webp",
+          "alt": "Jesus walks along a road between villages with the disciples and crowds, teaching and healing in the bright morning sun.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c4d0d9",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-03-03",
@@ -199,7 +267,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 3,
+          "image": "images/2027-03-03-1.webp",
+          "alt": "In a dark jail cell in Philippi, Paul and Silas sit in wooden stocks with sore backs, singing together.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#1d1b16",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "image": "images/2027-03-03-2.webp",
+          "alt": "The earth trembles and the prison doors swing open, and the chains fall away, in the middle of the night.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#aca89c",
+          "narration": []
+        },
+        {
+          "start": 7,
+          "end": 9,
+          "image": "images/2027-03-03-3.webp",
+          "alt": "The jailer kneels in front of Paul and Silas with a lamp, looking amazed and humble. Paul and Silas stand with gentle smiles.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#6e7881",
+          "narration": []
+        },
+        {
+          "start": 10,
+          "end": 12,
+          "image": "images/2027-03-03-4.webp",
+          "alt": "In the jailer's home, a family gathers at a table at night. The jailer gently washes Paul and Silas's backs while his wife and children smile.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#543e26",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-03-04",
