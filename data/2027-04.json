@@ -591,7 +591,81 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 14,
+          "image": "images/2027-04-02-1.webp",
+          "alt": "Joseph, a handsome young man in a simple tunic, works faithfully in the household of Potiphar in Egypt, carrying a tray, trusted by everyone.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#ede9e1",
+          "narration": []
+        },
+        {
+          "start": 15,
+          "end": 29,
+          "image": "images/2027-04-02-2.webp",
+          "alt": "Joseph sits in a dim prison cell with a small barred window and stripes of light, looking hopeful rather than sad.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#cdd6d7",
+          "narration": []
+        },
+        {
+          "start": 30,
+          "end": 44,
+          "image": "images/2027-04-02-3.webp",
+          "alt": "In the prison, two officials, the baker and the cup-bearer, look worried at Joseph, who listens kindly.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c0af92",
+          "narration": []
+        },
+        {
+          "start": 45,
+          "end": 59,
+          "image": "images/2027-04-02-4.webp",
+          "alt": "Two years later: Joseph waits in the prison while the cup-bearer, freed and in the palace, forgets him.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#1b1c18",
+          "narration": []
+        },
+        {
+          "start": 60,
+          "end": 74,
+          "image": "images/2027-04-02-5.webp",
+          "alt": "Pharaoh sits on a golden throne, worried, telling Joseph about his dreams. In the dream-bubble above, seven fat cows and seven thin cows, seven healthy grain heads and thin ones.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#969793",
+          "narration": []
+        },
+        {
+          "start": 75,
+          "end": 88,
+          "image": "images/2027-04-02-6.webp",
+          "alt": "Joseph explains the dreams to Pharaoh with open hands, and Pharaoh listens, amazed. Behind them, a big painting-style mural shows full barns and fields.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#a7906d",
+          "narration": []
+        },
+        {
+          "start": 89,
+          "end": 102,
+          "image": "images/2027-04-02-7.webp",
+          "alt": "Joseph, now dressed in white linen and a gold collar, rides in a chariot through a busy Egyptian city while people bow and cheer.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#d2cfc2",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-04-03",
@@ -1220,7 +1294,41 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-04-07-1.webp",
+          "alt": "Paul sits alone on a rock outside a city, looking tired and a little sad, with his hands open in prayer.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#a5b7b4",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 2,
+          "image": "images/2027-04-07-2.webp",
+          "alt": "A warm golden light shines down on Paul as he kneels, gently surrounding him. A soft strengthening glow.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c7cfd1",
+          "narration": []
+        },
+        {
+          "start": 3,
+          "end": 3,
+          "image": "images/2027-04-07-3.webp",
+          "alt": "Paul stands on a hill, with a big smile, arms spread, as sunlight pours over him and the road ahead.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#adbbc7",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-04-08",
@@ -1274,7 +1382,41 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-04-08-1.webp",
+          "alt": "A traveler arrives at a peaceful garden gate after a long road. A warm light flows from the gate to the road.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#a79f95",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "image": "images/2027-04-08-2.webp",
+          "alt": "Rain falls on a young tree which stands strong, its roots going down. A girl in a yellow coat watches it with patience from her window, then plants her own seed in the garden.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#92928a",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 4,
+          "image": "images/2027-04-08-3.webp",
+          "alt": "A bright rainbow glows over the garden as a family holds hands in the sunshine, feeling God's love poured out.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b7bfb7",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-04-09",
@@ -2158,7 +2300,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 2,
+          "image": "images/2027-04-13-1.webp",
+          "alt": "In an early church gathering in Jerusalem, believers happily lay gifts at the apostles' feet.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#bec4c6",
+          "narration": []
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "image": "images/2027-04-13-2.webp",
+          "alt": "Peter speaks gently but seriously to Ananias, who looks ashamed, covering his face. The believers gather around in a hush.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#cfdce6",
+          "narration": []
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "image": "images/2027-04-13-3.webp",
+          "alt": "Later, Sapphira walks in nervously, with her hands folded, and Peter asks her a question. She glances away, uneasy.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#d7ceb9",
+          "narration": []
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "image": "images/2027-04-13-4.webp",
+          "alt": "The believers stand quietly together in the sunlit courtyard, a respectful hush filling the room.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#acb3a9",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-04-14",
@@ -2298,7 +2484,31 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 0,
+          "image": "images/2027-04-15-1.webp",
+          "alt": "A boy and girl stand side by side in a garden, the boy gently telling his friend a hard truth with a kind face as the girl listens and nods.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#917a5b",
+          "narration": []
+        },
+        {
+          "start": 1,
+          "end": 1,
+          "image": "images/2027-04-15-2.webp",
+          "alt": "A group of neighbors sit around a table, speaking honestly and warmly with each other, passing bread.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#1f324d",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-04-16",
