@@ -497,7 +497,41 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-03-06-1.webp",
+          "alt": "The temple courtyard with stone treasury chests. Rich people drop shiny coins in with loud clinks, standing proudly.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b5c2c9",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 2,
+          "image": "images/2027-03-06-2.webp",
+          "alt": "Jesus calls his disciples close and speaks gently, one hand open toward the quiet woman across the courtyard.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#afa696",
+          "narration": []
+        },
+        {
+          "start": 3,
+          "end": 3,
+          "image": "images/2027-03-06-3.webp",
+          "alt": "The widow walks home in the golden evening light, small and calm, smiling softly. Behind her, a faint warm glow of light surrounds her.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c5b08e",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-03-07",
@@ -567,7 +601,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-03-07-1.webp",
+          "alt": "Abraham, old with a white beard, sits at the door of his tent in the heat of the day under big oak trees and sees three travelers coming down the road.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#8c8d6d",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "image": "images/2027-03-07-2.webp",
+          "alt": "Abraham bows low and invites the travelers to rest in the shade, pointing to a bowl and jar of water.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#7a774e",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "image": "images/2027-03-07-3.webp",
+          "alt": "Abraham hurries into the tent and asks Sarah to bake fresh bread, while Sarah kneads dough with flour on her hands.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#8a8c6d",
+          "narration": []
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "image": "images/2027-03-07-4.webp",
+          "alt": "Abraham brings a platter of food, curds and milk and meat, to the travelers who sit under the tree.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#80805c",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-03-08",
@@ -733,7 +811,41 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-03-10-1.webp",
+          "alt": "Poor but joyful believers in Macedonia, in simple clothes, gather happily in a small stone courtyard.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c3d2dd",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "image": "images/2027-03-10-2.webp",
+          "alt": "A group of believers, pooling their little coins in a clay jar, hand it to a messenger, begging to help.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#a08567",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 4,
+          "image": "images/2027-03-10-3.webp",
+          "alt": "They kneel together in thanks, praying before they send their gift, heads bowed in a circle in a small room, with a golden glow in the center.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#a19476",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-03-11",
@@ -865,7 +977,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 3,
+          "image": "images/2027-03-12-1.webp",
+          "alt": "Two mothers stand in the great throne room before King Solomon, each carrying emotions of worry.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b7a281",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "image": "images/2027-03-12-2.webp",
+          "alt": "The two women argue gently, each pointing at the baby while Solomon listens carefully with one hand on his chin.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b7b5ad",
+          "narration": []
+        },
+        {
+          "start": 7,
+          "end": 9,
+          "image": "images/2027-03-12-3.webp",
+          "alt": "Solomon holds out his hand and gives an order, and a guard carries a sword (held safely pointed down and never threatening the baby).",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#9b9286",
+          "narration": []
+        },
+        {
+          "start": 10,
+          "end": 12,
+          "image": "images/2027-03-12-4.webp",
+          "alt": "One mother kneels, begging Solomon to give the baby to the other woman so it will be safe.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#dddad0",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-03-13",
@@ -1345,7 +1501,21 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 0,
+          "image": "images/2027-03-18-1.webp",
+          "alt": "A child kneels at a window at sunrise with open hands, asking God for help with a hard problem.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#e5d7b5",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-03-19",
@@ -2410,6 +2580,40 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-03-31-1.webp",
+          "alt": "Thomas, with dark curly hair and an olive tunic, stands in an upper room doorway, with arms crossed, as the other disciples excitedly try to tell him the news.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#d8cbb5",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "image": "images/2027-03-31-2.webp",
+          "alt": "A week later, in the same room with the door shut, the disciples are gathered when Jesus appears, standing among them, calm and glowing with peace.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#25343c",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "image": "images/2027-03-31-3.webp",
+          "alt": "Thomas kneels in joy, hands raised, with tears in his eyes, while Jesus smiles lovingly at him.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#9f9e9b",
+          "narration": []
+        }
+      ]
+    }
   }
 ]
