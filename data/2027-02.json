@@ -641,7 +641,71 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 7,
+          "image": "images/2027-02-05-1.webp",
+          "alt": "David and Jonathan standing together in a green field. Jonathan, a tall prince in a blue cloak, gives David his own robe and bow, smiling.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#dcded7",
+          "narration": []
+        },
+        {
+          "start": 8,
+          "end": 15,
+          "image": "images/2027-02-05-2.webp",
+          "alt": "David and Jonathan whisper urgently beside a boulder in the countryside at dawn, making a promise to protect each other.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#d8d1ca",
+          "narration": []
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "image": "images/2027-02-05-3.webp",
+          "alt": "Jonathan holding a bow and arrows, kneeling to talk to David in a field. In the distance, a small boy stands with an arrow quiver.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b9cedd",
+          "narration": []
+        },
+        {
+          "start": 24,
+          "end": 31,
+          "image": "images/2027-02-05-4.webp",
+          "alt": "A feast table with the king's empty seat. Jonathan sits looking worried at David's empty place, while King Saul at the head looks stern.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#62482e",
+          "narration": []
+        },
+        {
+          "start": 32,
+          "end": 38,
+          "image": "images/2027-02-05-5.webp",
+          "alt": "Outside in the field, Jonathan shoots an arrow far into the distance while a young servant boy runs after it.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c6d1d8",
+          "narration": []
+        },
+        {
+          "start": 39,
+          "end": 45,
+          "image": "images/2027-02-05-6.webp",
+          "alt": "David and Jonathan hug tearfully near a rock, goodbye, at sunset. They look at each other with deep friendship, promising to be faithful.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#a9afae",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-02-06",
@@ -723,7 +787,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 3,
+          "image": "images/2027-02-06-1.webp",
+          "alt": "Naomi, an older woman, stands on a dusty road leaving Moab with her two daughters-in-law, Ruth and Orpah.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#d4d3d2",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "image": "images/2027-02-06-2.webp",
+          "alt": "Naomi gently asks the two young women to go back home, a hand raised kindly. Orpah wipes tears with her sleeve.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#ddd3bb",
+          "narration": []
+        },
+        {
+          "start": 7,
+          "end": 9,
+          "image": "images/2027-02-06-3.webp",
+          "alt": "Orpah hugs Naomi goodbye and walks back along the road, looking back. Ruth stays beside Naomi, steady, determined.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#e4ddce",
+          "narration": []
+        },
+        {
+          "start": 10,
+          "end": 12,
+          "image": "images/2027-02-06-4.webp",
+          "alt": "Ruth holds Naomi's hand and looks at her with a loving, faithful smile. The road to Bethlehem stretches ahead into a bright sunrise.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#cacfd1",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-02-07",
@@ -813,7 +921,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 2,
+          "image": "images/2027-02-07-1.webp",
+          "alt": "A crowded house in Capernaum with Jesus teaching inside. A mob of people fills the doorway and courtyard.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#bdcad4",
+          "narration": []
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "image": "images/2027-02-07-2.webp",
+          "alt": "The four friends climb the outside stairs to the flat roof and carefully lift off some of the roof tiles, with the man on his mat beside them.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c1d0db",
+          "narration": []
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "image": "images/2027-02-07-3.webp",
+          "alt": "The man on the mat is lowered through the hole in the roof on ropes into the room, right in front of Jesus.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#625036",
+          "narration": []
+        },
+        {
+          "start": 9,
+          "end": 11,
+          "image": "images/2027-02-07-4.webp",
+          "alt": "The man stands up, smiling, rolls up his mat and carries it out. Jesus, the four friends and the crowd all look amazed and joyful, some raising hands in praise.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#957d5d",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-02-08",
@@ -871,7 +1023,41 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-02-08-1.webp",
+          "alt": "A rocky valley. Joshua leads Israelite soldiers into the fight against distant Amalekite warriors (shown far away, never gory).",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#a1bdd7",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "image": "images/2027-02-08-2.webp",
+          "alt": "On the hilltop, Moses, holding up his staff in both hands, stands with arms raised high toward the sky.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b3c0c8",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "image": "images/2027-02-08-3.webp",
+          "alt": "Moses sits on a flat stone, tired, with his arms still lifted as Aaron and Hur stand at each side holding his hands up.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c6c9c9",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-02-09",
@@ -913,7 +1099,31 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-02-09-1.webp",
+          "alt": "Saul (now Paul), a newly changed man in a dark cloak, walks nervously toward a group of believers in Jerusalem, who stand back, unsure.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#ccd5d5",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 2,
+          "image": "images/2027-02-09-2.webp",
+          "alt": "Barnabas puts his arm around Paul as they walk together into the city, welcoming him. Believers smile cautiously and follow.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#afb7ae",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-02-10",
@@ -979,7 +1189,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-02-10-1.webp",
+          "alt": "A cozy house in Bethany. Jesus reclines at a table with Lazarus and his friends, Martha serves bowls of food, and the room glows with lamplight.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#694f35",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "image": "images/2027-02-10-2.webp",
+          "alt": "Mary kneels near Jesus, gently pouring a small jar of sweet-smelling ointment onto his feet, with her long hair nearby.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#e1ceac",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "image": "images/2027-02-10-3.webp",
+          "alt": "Judas, in a brown cloak, stands arms crossed with a stern face while the other guests look at him.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#a19179",
+          "narration": []
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "image": "images/2027-02-10-4.webp",
+          "alt": "Jesus smiles kindly at Mary and gestures calmly with an open hand, comforting her. Mary looks up at him with grateful eyes.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#968d82",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-02-11",
@@ -1013,7 +1267,21 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 0,
+          "image": "images/2027-02-11-1.webp",
+          "alt": "Two young friends, one wearing a red tunic and one in blue, walk together on a country road with their arms around each other, laughing.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#a8c6db",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-02-12",
@@ -1099,7 +1367,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 3,
+          "image": "images/2027-02-12-1.webp",
+          "alt": "A teacher of the law in a long robe stands before Jesus on a hillside road, asking a question with a serious face.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c3c7c3",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "image": "images/2027-02-12-2.webp",
+          "alt": "On a rocky road to Jericho, a wounded traveler lies beside the road (gently shown, bandaged or resting, no blood).",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c7d1d3",
+          "narration": []
+        },
+        {
+          "start": 7,
+          "end": 9,
+          "image": "images/2027-02-12-3.webp",
+          "alt": "A kind Samaritan traveler, with a donkey carrying jars of oil and wine, kneels by the injured man, gently bandaging his arm.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c1d2df",
+          "narration": []
+        },
+        {
+          "start": 10,
+          "end": 12,
+          "image": "images/2027-02-12-4.webp",
+          "alt": "The Samaritan lifts the man onto his donkey and walks him up to an inn, where the innkeeper meets them at the door.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#a19b8f",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-02-13",
@@ -1149,7 +1461,41 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-02-13-1.webp",
+          "alt": "Mothers and fathers bring their little children to Jesus, who sits under a shady tree with the disciples nearby, looking stern at the crowd.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#898a69",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 2,
+          "image": "images/2027-02-13-2.webp",
+          "alt": "Jesus kneels at a child's level, smiling, as the children gather around him. A little girl hands him a flower.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#dac895",
+          "narration": []
+        },
+        {
+          "start": 3,
+          "end": 3,
+          "image": "images/2027-02-13-3.webp",
+          "alt": "Jesus gathers the children into his arms and blesses them, a hand resting on a child's head.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#d6d2c6",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-02-14",
@@ -1275,7 +1621,61 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 4,
+          "image": "images/2027-02-14-1.webp",
+          "alt": "Ruth, with a gray-brown shawl, walks to a golden barley field at harvest time with Naomi's blessing, carrying a basket.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c1cbbc",
+          "narration": []
+        },
+        {
+          "start": 5,
+          "end": 9,
+          "image": "images/2027-02-14-2.webp",
+          "alt": "Ruth kneels in the field gathering fallen grain, stalks around her golden in the sun. Boaz stands close by, talking kindly to Ruth as a servant points toward her.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#d5d4c9",
+          "narration": []
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "image": "images/2027-02-14-3.webp",
+          "alt": "Boaz speaks gently, telling Ruth to drink water and eat with his workers, and to stay in his fields.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#a6a897",
+          "narration": []
+        },
+        {
+          "start": 15,
+          "end": 18,
+          "image": "images/2027-02-14-4.webp",
+          "alt": "Boaz gives orders to his workers to leave extra grain on purpose. Ruth gathers an enormous bundle of barley, beaming.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b4c0c2",
+          "narration": []
+        },
+        {
+          "start": 19,
+          "end": 22,
+          "image": "images/2027-02-14-5.webp",
+          "alt": "Ruth arrives home at golden evening, carrying a heavy bundle of barley, and Naomi greets her at the door, astonished and happy.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#867768",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-02-15",
@@ -1337,7 +1737,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-02-15-1.webp",
+          "alt": "Dorcas, a kind woman, sits in a sunny upstairs room in Joppa surrounded by baskets of colorful cloth, sewing a coat for a widow's child.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#6c4e29",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "image": "images/2027-02-15-2.webp",
+          "alt": "Two disciples hurry along a dusty road from Joppa to Lydda to find Peter, who listens with concern.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#d4d7ce",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "image": "images/2027-02-15-3.webp",
+          "alt": "Peter kneels beside Dorcas's resting bed in the upstairs room with women standing around holding her handmade clothes, praying quietly.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c2baa8",
+          "narration": []
+        },
+        {
+          "start": 6,
+          "end": 6,
+          "image": "images/2027-02-15-4.webp",
+          "alt": "Peter helps Dorcas stand and presents her to a crowd of smiling widows and neighbors in the doorway.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#af8448",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-02-16",
@@ -1395,7 +1839,41 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-02-16-1.webp",
+          "alt": "A simple synagogue on the Sabbath. A man with a bent hand sits in the front row.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#d9d6bf",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "image": "images/2027-02-16-2.webp",
+          "alt": "Jesus stands the man up in front of everyone, hand open, speaking gently. The leaders look away, silent.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b4b8a7",
+          "narration": []
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "image": "images/2027-02-16-3.webp",
+          "alt": "Jesus looks around the room with a sad, gentle, serious face and holds out a hand toward the man.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#d1d2cc",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-02-17",
@@ -1453,7 +1931,41 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 1,
+          "image": "images/2027-02-17-1.webp",
+          "alt": "Two children sit together on a village wall. One shares a piece of bread with the other and gives a gentle smile.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b9bca4",
+          "narration": []
+        },
+        {
+          "start": 2,
+          "end": 2,
+          "image": "images/2027-02-17-2.webp",
+          "alt": "A girl proudly tells the truth to her mother, who hugs her, while a neighbor boy smiles at both of them.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#706969",
+          "narration": []
+        },
+        {
+          "start": 3,
+          "end": 3,
+          "image": "images/2027-02-17-3.webp",
+          "alt": "A family walks together on a long road toward a hopeful sunrise, holding hands and carrying bundles, trusting and hoping together.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#ccbfba",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-02-18",
@@ -1715,7 +2227,61 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 4,
+          "image": "images/2027-02-20-1.webp",
+          "alt": "A young man stands at the doorstep of a lovely home, receiving his share of money from his father and waving goodbye with a big smile, while his older brother stands at the field looking on.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c4c4bf",
+          "narration": []
+        },
+        {
+          "start": 5,
+          "end": 9,
+          "image": "images/2027-02-20-2.webp",
+          "alt": "The young man, in torn clothes, sits alone in a far country, thinking of home, then walks the long road back, rehearsing what to say.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#cbd1cd",
+          "narration": []
+        },
+        {
+          "start": 10,
+          "end": 13,
+          "image": "images/2027-02-20-3.webp",
+          "alt": "The father hugs his son tightly on the road, tears of joy streaming. Servants rush up with a fine robe, a ring and sandals.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#cab689",
+          "narration": []
+        },
+        {
+          "start": 14,
+          "end": 17,
+          "image": "images/2027-02-20-4.webp",
+          "alt": "A celebration at the father's house: tables of food, musicians, dancers, a fatted calf roasting.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#e7c582",
+          "narration": []
+        },
+        {
+          "start": 18,
+          "end": 21,
+          "image": "images/2027-02-20-5.webp",
+          "alt": "The father stands with the older brother in the evening field, a hand on his shoulder, speaking gently while the older brother looks down.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#9184a2",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-02-21",
@@ -1757,7 +2323,31 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 0,
+          "image": "images/2027-02-21-1.webp",
+          "alt": "Peter asks Jesus a serious question as the disciples gather around him on a village road. Peter holds up a few fingers as though counting, curious and earnest.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#d6dbd9",
+          "narration": []
+        },
+        {
+          "start": 1,
+          "end": 1,
+          "image": "images/2027-02-21-2.webp",
+          "alt": "Jesus smiles kindly at Peter, gesturing wide with both hands as if to say \"many, many times.\" A line of candles or stars in the sky above them suggests countless forgiveness.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#c8cfce",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-02-22",
@@ -1831,7 +2421,51 @@
           ]
         ]
       ]
-    ]
+    ],
+    "comic": {
+      "panels": [
+        {
+          "start": 0,
+          "end": 2,
+          "image": "images/2027-02-22-1.webp",
+          "alt": "A crowded street in Jericho with a happy crowd waiting for Jesus. Zacchaeus, a short man in purple and gold robes, tries to see but is blocked by tall people.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#9ca485",
+          "narration": []
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "image": "images/2027-02-22-2.webp",
+          "alt": "Zacchaeus climbs a sycamore tree, peeking through green leaves with a big grin. Below, Jesus stops under the tree and looks up at him with a warm, friendly smile, pointing to him.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#a39f82",
+          "narration": []
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "image": "images/2027-02-22-3.webp",
+          "alt": "People in the crowd grumble and frown as Jesus walks with Zacchaeus toward his house. At the door, Zacchaeus holds out a bag of coins, kind and eager to give.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b0c0c1",
+          "narration": []
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "image": "images/2027-02-22-4.webp",
+          "alt": "In Zacchaeus's house, Zacchaeus gives bags of coins to poor families while Jesus watches, smiling and happy.",
+          "speech": false,
+          "ratio": 1.5,
+          "sky": "#b5a68a",
+          "narration": []
+        }
+      ]
+    }
   },
   {
     "date": "2027-02-23",
