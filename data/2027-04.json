@@ -2158,51 +2158,7 @@
           ]
         ]
       ]
-    ],
-    "comic": {
-      "panels": [
-        {
-          "start": 0,
-          "end": 2,
-          "image": "images/2027-04-13-1.webp",
-          "alt": "In an early church gathering in Jerusalem, believers happily lay gifts at the apostles' feet.",
-          "speech": false,
-          "ratio": 1.5,
-          "sky": "#bec4c6",
-          "narration": []
-        },
-        {
-          "start": 3,
-          "end": 5,
-          "image": "images/2027-04-13-2.webp",
-          "alt": "Peter speaks gently but seriously to Ananias, who looks ashamed, covering his face. The believers gather around in a hush.",
-          "speech": false,
-          "ratio": 1.5,
-          "sky": "#cfdce6",
-          "narration": []
-        },
-        {
-          "start": 6,
-          "end": 8,
-          "image": "images/2027-04-13-3.webp",
-          "alt": "Later, Sapphira walks in nervously, with her hands folded, and Peter asks her a question. She glances away, uneasy.",
-          "speech": false,
-          "ratio": 1.5,
-          "sky": "#d7ceb9",
-          "narration": []
-        },
-        {
-          "start": 9,
-          "end": 10,
-          "image": "images/2027-04-13-4.webp",
-          "alt": "The believers stand quietly together in the sunlit courtyard, a respectful hush filling the room.",
-          "speech": false,
-          "ratio": 1.5,
-          "sky": "#acb3a9",
-          "narration": []
-        }
-      ]
-    }
+    ]
   },
   {
     "date": "2027-04-14",
